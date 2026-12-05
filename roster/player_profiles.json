@@ -1237,7 +1237,7 @@
     "dateOfBirth": "9/8/2005",
     "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
     "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1276339",
-    "fetchedAt": "2026-11-02T04:42:30.622764+00:00",
+    "fetchedAt": "2026-12-05T12:31:33.336908+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
   },
@@ -9697,7 +9697,7 @@
     "dateOfBirth": "29/8/1991",
     "headshot": "https://a.espncdn.com/i/headshots/cricket/players/full/1108375.png",
     "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1108375",
-    "fetchedAt": "2026-11-03T20:46:58.147831+00:00",
+    "fetchedAt": "2026-12-05T12:31:34.046544+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
   },
@@ -10076,6 +10076,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/cricket/players/full/542023.png",
     "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/542023",
     "fetchedAt": "2026-12-03T03:01:14.655938+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "215d0a6e": {
+    "name": "Tim Short",
+    "role": null,
+    "position": "Unknown",
+    "bat_hand": null,
+    "bowl_arm": null,
+    "bowl_style": null,
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": null,
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1564682",
+    "fetchedAt": "2026-12-05T12:31:31.624299+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
   }
