@@ -10096,5 +10096,39 @@
     "fetchedAt": "2026-12-05T12:31:31.624299+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
+  },
+  "20afc7e7": {
+    "name": "Tiaan van Vuuren",
+    "role": "allround",
+    "position": "Allrounder",
+    "bat_hand": "R",
+    "bowl_arm": "L",
+    "bowl_style": "fast-medium",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "31/7/2001",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/696439",
+    "fetchedAt": "2026-12-08T14:50:29.169531+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "02802468": {
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "492ff0c2": {
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "7923a51d": {
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "a6c17509": {
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
   }
 }
