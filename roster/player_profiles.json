@@ -10121,7 +10121,21 @@
   },
   "492ff0c2": {
     "bioChecked": true,
-    "measurementStatus": "No linked biography with published measurements"
+    "measurementStatus": "No linked biography with published measurements",
+    "name": "Ripon Mondol",
+    "role": "bowl",
+    "position": "Bowler",
+    "bat_hand": "R",
+    "bowl_arm": "R",
+    "bowl_style": "medium",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "21/3/2003",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1276980",
+    "fetchedAt": "2026-12-09T17:15:29.360698+00:00"
   },
   "7923a51d": {
     "bioChecked": true,
