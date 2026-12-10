@@ -10117,7 +10117,21 @@
   },
   "02802468": {
     "bioChecked": true,
-    "measurementStatus": "No linked biography with published measurements"
+    "measurementStatus": "No linked biography with published measurements",
+    "name": "Ali Nadeem Abbasi",
+    "role": "wk",
+    "position": "Wicketkeeper batter",
+    "bat_hand": "R",
+    "bowl_arm": null,
+    "bowl_style": null,
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "9/11/1992",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/498372",
+    "fetchedAt": "2026-12-10T18:49:09.971101+00:00"
   },
   "492ff0c2": {
     "bioChecked": true,
@@ -10139,10 +10153,38 @@
   },
   "7923a51d": {
     "bioChecked": true,
-    "measurementStatus": "No linked biography with published measurements"
+    "measurementStatus": "No linked biography with published measurements",
+    "name": "Mohammad Naim Sheikh",
+    "role": "bat",
+    "position": "Opening batter",
+    "bat_hand": "L",
+    "bowl_arm": null,
+    "bowl_style": null,
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "22/8/1999",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/full/990081.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/990081",
+    "fetchedAt": "2026-12-10T18:49:10.218435+00:00"
   },
   "a6c17509": {
     "bioChecked": true,
-    "measurementStatus": "No linked biography with published measurements"
+    "measurementStatus": "No linked biography with published measurements",
+    "name": "Toby Edward Albert",
+    "role": "bat",
+    "position": "Opening batter",
+    "bat_hand": "R",
+    "bowl_arm": null,
+    "bowl_style": null,
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "12/11/2001",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1260388",
+    "fetchedAt": "2026-12-10T18:49:10.272306+00:00"
   }
 }
