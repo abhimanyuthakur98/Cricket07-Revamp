@@ -10186,5 +10186,23 @@
     "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
     "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1260388",
     "fetchedAt": "2026-12-10T18:49:10.272306+00:00"
+  },
+  "f0af99a7": {
+    "name": "Donovan Ferreira",
+    "role": "allround",
+    "position": "Allrounder",
+    "bat_hand": "R",
+    "bowl_arm": "R",
+    "bowl_style": "offspin",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "21/7/1998",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/698315",
+    "fetchedAt": "2026-12-11T20:00:36.711898+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
   }
 }
