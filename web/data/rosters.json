@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-11",
-  "generatedAt": "2026-12-11T20:00:32.533866+00:00",
+  "asOf": "2026-12-12",
+  "generatedAt": "2026-12-12T18:50:42.667644+00:00",
   "source": {
     "name": "Cricsheet",
     "url": "https://cricsheet.org/",
@@ -752,7 +752,7 @@
                 "openingSpells": 1
               },
               "ratings": {
-                "batting": 48,
+                "batting": 49,
                 "bowling": 44,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -779,7 +779,7 @@
                 "openingSpells": 2
               },
               "ratings": {
-                "batting": 47,
+                "batting": 48,
                 "bowling": 39,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -806,7 +806,7 @@
                 "openingSpells": 3
               },
               "ratings": {
-                "batting": 45,
+                "batting": 46,
                 "bowling": 43,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -1180,7 +1180,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 58,
+                "batting": 57,
                 "bowling": 51,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -1554,7 +1554,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 80,
+                "batting": 79,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -2253,7 +2253,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 47,
+                "bowling": 48,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -2437,7 +2437,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 69,
+                "batting": 68,
                 "bowling": 44,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -2840,7 +2840,7 @@
               "ratings": {
                 "batting": 56,
                 "bowling": null,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
@@ -3270,7 +3270,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 46,
+                "batting": 47,
                 "bowling": 48,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -3455,7 +3455,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 59,
+                "batting": 58,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -4288,7 +4288,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 48,
+                "batting": 49,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -4500,7 +4500,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 67,
+                "batting": 66,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -5660,7 +5660,7 @@
               "ratings": {
                 "batting": 50,
                 "bowling": 56,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": false,
@@ -6248,7 +6248,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 51,
+                "batting": 50,
                 "bowling": 48,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -6997,7 +6997,7 @@
               },
               "ratings": {
                 "batting": 47,
-                "bowling": 47,
+                "bowling": 48,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -7694,7 +7694,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 50,
+                "batting": 49,
                 "bowling": 49,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -7827,7 +7827,7 @@
               "ratings": {
                 "batting": 60,
                 "bowling": null,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
@@ -9217,7 +9217,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 64,
+                "batting": 63,
                 "bowling": 48,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -11388,7 +11388,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 55,
+                "batting": 54,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12757,7 +12757,7 @@
                 "openingSpells": 1
               },
               "ratings": {
-                "batting": 48,
+                "batting": 49,
                 "bowling": 49,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12998,7 +12998,7 @@
               "ratings": {
                 "batting": 55,
                 "bowling": 49,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
@@ -13397,7 +13397,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 75,
+                "batting": 74,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -15389,7 +15389,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 52,
+                "bowling": 51,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -15709,7 +15709,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 59,
+                "bowling": 58,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -16754,7 +16754,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 55,
+                "bowling": 54,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -17220,18 +17220,18 @@
               "id": "5b7ab5a9",
               "name": "CV Varun",
               "lastPlayed": "2026-11-01",
-              "matches": 19,
+              "matches": 18,
               "stats": {
                 "runs": 6,
-                "ballsFaced": 14,
-                "dismissals": 3,
-                "legalBalls": 396,
-                "conceded": 605,
-                "wickets": 28,
+                "ballsFaced": 12,
+                "dismissals": 2,
+                "legalBalls": 372,
+                "conceded": 576,
+                "wickets": 26,
                 "catches": 4,
                 "stumpings": 0,
-                "battingInnings": 6,
-                "battingPositionTotal": 58,
+                "battingInnings": 5,
+                "battingPositionTotal": 48,
                 "openingSpells": 0
               },
               "ratings": {
@@ -17436,19 +17436,19 @@
               "id": "462411b3",
               "name": "JJ Bumrah",
               "lastPlayed": "2026-10-03",
-              "matches": 16,
+              "matches": 15,
               "stats": {
                 "runs": 4,
                 "ballsFaced": 3,
                 "dismissals": 2,
-                "legalBalls": 342,
-                "conceded": 418,
+                "legalBalls": 318,
+                "conceded": 373,
                 "wickets": 22,
                 "catches": 1,
                 "stumpings": 0,
-                "battingInnings": 3,
-                "battingPositionTotal": 32,
-                "openingSpells": 6
+                "battingInnings": 2,
+                "battingPositionTotal": 21,
+                "openingSpells": 5
               },
               "ratings": {
                 "batting": 50,
@@ -18254,7 +18254,7 @@
               },
               "ratings": {
                 "batting": 48,
-                "bowling": 61,
+                "bowling": 60,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -18547,7 +18547,7 @@
               },
               "ratings": {
                 "batting": 57,
-                "bowling": 54,
+                "bowling": 53,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -19591,7 +19591,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 54,
+                "batting": 53,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -19645,7 +19645,7 @@
                 "openingSpells": 1
               },
               "ratings": {
-                "batting": 79,
+                "batting": 78,
                 "bowling": 50,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -20609,7 +20609,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 49,
+                "batting": 50,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -21130,18 +21130,18 @@
               "id": "844e79d1",
               "name": "D Brevis",
               "lastPlayed": "2026-12-10",
-              "matches": 19,
+              "matches": 18,
               "stats": {
-                "runs": 537,
-                "ballsFaced": 336,
-                "dismissals": 15,
+                "runs": 523,
+                "ballsFaced": 326,
+                "dismissals": 14,
                 "legalBalls": 12,
                 "conceded": 22,
                 "wickets": 1,
-                "catches": 10,
+                "catches": 9,
                 "stumpings": 0,
-                "battingInnings": 17,
-                "battingPositionTotal": 61,
+                "battingInnings": 16,
+                "battingPositionTotal": 57,
                 "openingSpells": 0
               },
               "ratings": {
@@ -21184,18 +21184,18 @@
               "id": "f0af99a7",
               "name": "D Ferreira",
               "lastPlayed": "2026-12-10",
-              "matches": 4,
+              "matches": 3,
               "stats": {
-                "runs": 50,
-                "ballsFaced": 32,
+                "runs": 20,
+                "ballsFaced": 16,
                 "dismissals": 2,
-                "legalBalls": 24,
-                "conceded": 49,
+                "legalBalls": 18,
+                "conceded": 35,
                 "wickets": 0,
                 "catches": 0,
                 "stumpings": 0,
-                "battingInnings": 3,
-                "battingPositionTotal": 18,
+                "battingInnings": 2,
+                "battingPositionTotal": 13,
                 "openingSpells": 0
               },
               "ratings": {
@@ -21535,14 +21535,14 @@
               "id": "f892fcf9",
               "name": "L Sipamla",
               "lastPlayed": "2026-08-28",
-              "matches": 3,
+              "matches": 2,
               "stats": {
                 "runs": 4,
                 "ballsFaced": 5,
                 "dismissals": 0,
-                "legalBalls": 47,
-                "conceded": 88,
-                "wickets": 3,
+                "legalBalls": 23,
+                "conceded": 42,
+                "wickets": 1,
                 "catches": 0,
                 "stumpings": 0,
                 "battingInnings": 1,
@@ -21844,7 +21844,7 @@
               },
               "ratings": {
                 "batting": 49,
-                "bowling": 43,
+                "bowling": 44,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
