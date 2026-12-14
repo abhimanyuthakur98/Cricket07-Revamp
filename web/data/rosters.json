@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-13",
-  "generatedAt": "2026-12-13T18:19:17.484989+00:00",
+  "asOf": "2026-12-14",
+  "generatedAt": "2026-12-14T19:57:11.937841+00:00",
   "source": {
     "name": "Cricsheet",
     "url": "https://cricsheet.org/",
@@ -18,44 +18,44 @@
           "name": "Australia",
           "gameTeamId": 0,
           "logo": "assets/teams/aus.png",
-          "latestMatch": "2026-10-31",
-          "latestMatchId": "1525661.json",
+          "latestMatch": "2026-12-13",
+          "latestMatchId": "1528711.json",
           "startingXI": [
-            "218d4d78",
             "12b610c2",
-            "fa433be6",
+            "218d4d78",
+            "c56fc66d",
+            "30a45b23",
             "eaa76d3c",
             "989889ff",
             "69d03465",
-            "fe366f34",
             "ded9240e",
             "3fb19989",
-            "96a6a7ad",
-            "03806cf8"
+            "aa3c7a7a",
+            "d167edd3"
           ],
-          "stale": true,
+          "stale": false,
           "players": [
             {
-              "id": "218d4d78",
-              "name": "MT Renshaw",
-              "lastPlayed": "2026-10-31",
-              "matches": 4,
+              "id": "12b610c2",
+              "name": "TM Head",
+              "lastPlayed": "2026-12-13",
+              "matches": 9,
               "stats": {
-                "runs": 377,
-                "ballsFaced": 717,
-                "dismissals": 7,
-                "legalBalls": 180,
-                "conceded": 90,
-                "wickets": 2,
+                "runs": 728,
+                "ballsFaced": 1015,
+                "dismissals": 17,
+                "legalBalls": 240,
+                "conceded": 166,
+                "wickets": 0,
                 "catches": 4,
                 "stumpings": 0,
-                "battingInnings": 7,
-                "battingPositionTotal": 25,
+                "battingInnings": 17,
+                "battingPositionTotal": 24,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 64,
-                "bowling": 46,
+                "batting": 53,
+                "bowling": 44,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -63,26 +63,26 @@
               "battingOrder": 1
             },
             {
-              "id": "12b610c2",
-              "name": "TM Head",
-              "lastPlayed": "2026-10-31",
-              "matches": 8,
+              "id": "218d4d78",
+              "name": "MT Renshaw",
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
               "stats": {
-                "runs": 701,
-                "ballsFaced": 964,
-                "dismissals": 15,
-                "legalBalls": 198,
-                "conceded": 144,
-                "wickets": 0,
+                "runs": 417,
+                "ballsFaced": 825,
+                "dismissals": 9,
+                "legalBalls": 234,
+                "conceded": 104,
+                "wickets": 2,
                 "catches": 4,
                 "stumpings": 0,
-                "battingInnings": 15,
-                "battingPositionTotal": 21,
+                "battingInnings": 9,
+                "battingPositionTotal": 28,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 56,
-                "bowling": 46,
+                "batting": 58,
+                "bowling": 45,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -90,26 +90,26 @@
               "battingOrder": 2
             },
             {
-              "id": "fa433be6",
-              "name": "M Labuschagne",
-              "lastPlayed": "2026-10-31",
-              "matches": 8,
+              "id": "c56fc66d",
+              "name": "J Clayton",
+              "lastPlayed": "2026-12-13",
+              "matches": 1,
               "stats": {
-                "runs": 298,
-                "ballsFaced": 565,
-                "dismissals": 15,
-                "legalBalls": 114,
-                "conceded": 72,
-                "wickets": 2,
-                "catches": 7,
+                "runs": 209,
+                "ballsFaced": 472,
+                "dismissals": 2,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 1,
                 "stumpings": 0,
-                "battingInnings": 15,
-                "battingPositionTotal": 47,
+                "battingInnings": 2,
+                "battingPositionTotal": 6,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 48,
-                "bowling": 48,
+                "batting": 85,
+                "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -117,26 +117,26 @@
               "battingOrder": 3
             },
             {
-              "id": "eaa76d3c",
-              "name": "C Green",
-              "lastPlayed": "2026-10-31",
-              "matches": 6,
+              "id": "30a45b23",
+              "name": "SPD Smith",
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
               "stats": {
-                "runs": 378,
-                "ballsFaced": 702,
-                "dismissals": 10,
-                "legalBalls": 335,
-                "conceded": 236,
-                "wickets": 3,
-                "catches": 7,
+                "runs": 495,
+                "ballsFaced": 887,
+                "dismissals": 12,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 15,
                 "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 63,
+                "battingInnings": 13,
+                "battingPositionTotal": 58,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 60,
-                "bowling": 48,
+                "batting": 54,
+                "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -144,58 +144,193 @@
               "battingOrder": 4
             },
             {
-              "id": "989889ff",
-              "name": "JP Inglis",
-              "lastPlayed": "2026-10-31",
-              "matches": 2,
+              "id": "eaa76d3c",
+              "name": "C Green",
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
               "stats": {
-                "runs": 148,
-                "ballsFaced": 211,
-                "dismissals": 4,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 1,
+                "runs": 485,
+                "ballsFaced": 886,
+                "dismissals": 12,
+                "legalBalls": 419,
+                "conceded": 272,
+                "wickets": 3,
+                "catches": 8,
                 "stumpings": 0,
-                "battingInnings": 4,
-                "battingPositionTotal": 24,
+                "battingInnings": 13,
+                "battingPositionTotal": 73,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 59,
-                "bowling": null,
-                "confidence": "limited",
+                "batting": 63,
+                "bowling": 44,
+                "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
               "battingOrder": 5
             },
             {
-              "id": "69d03465",
-              "name": "AT Carey",
-              "lastPlayed": "2026-10-31",
-              "matches": 8,
+              "id": "989889ff",
+              "name": "JP Inglis",
+              "lastPlayed": "2026-12-13",
+              "matches": 3,
               "stats": {
-                "runs": 445,
-                "ballsFaced": 806,
-                "dismissals": 13,
+                "runs": 173,
+                "ballsFaced": 284,
+                "dismissals": 6,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 30,
-                "stumpings": 2,
-                "battingInnings": 15,
-                "battingPositionTotal": 95,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 6,
+                "battingPositionTotal": 36,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 51,
+                "batting": 52,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
               "battingOrder": 6
+            },
+            {
+              "id": "69d03465",
+              "name": "AT Carey",
+              "lastPlayed": "2026-12-13",
+              "matches": 9,
+              "stats": {
+                "runs": 514,
+                "ballsFaced": 1030,
+                "dismissals": 14,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 32,
+                "stumpings": 3,
+                "battingInnings": 17,
+                "battingPositionTotal": 109,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 54,
+                "bowling": null,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 7
+            },
+            {
+              "id": "ded9240e",
+              "name": "PJ Cummins",
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
+              "stats": {
+                "runs": 200,
+                "ballsFaced": 550,
+                "dismissals": 11,
+                "legalBalls": 1264,
+                "conceded": 664,
+                "wickets": 21,
+                "catches": 3,
+                "stumpings": 0,
+                "battingInnings": 13,
+                "battingPositionTotal": 107,
+                "openingSpells": 3
+              },
+              "ratings": {
+                "batting": 47,
+                "bowling": 42,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 8
+            },
+            {
+              "id": "3fb19989",
+              "name": "MA Starc",
+              "lastPlayed": "2026-12-13",
+              "matches": 9,
+              "stats": {
+                "runs": 133,
+                "ballsFaced": 288,
+                "dismissals": 13,
+                "legalBalls": 1632,
+                "conceded": 913,
+                "wickets": 42,
+                "catches": 7,
+                "stumpings": 0,
+                "battingInnings": 14,
+                "battingPositionTotal": 129,
+                "openingSpells": 16
+              },
+              "ratings": {
+                "batting": 44,
+                "bowling": 48,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 9
+            },
+            {
+              "id": "aa3c7a7a",
+              "name": "CJ Rocchiccioli",
+              "lastPlayed": "2026-12-13",
+              "matches": 1,
+              "stats": {
+                "runs": 9,
+                "ballsFaced": 18,
+                "dismissals": 1,
+                "legalBalls": 258,
+                "conceded": 125,
+                "wickets": 4,
+                "catches": 0,
+                "stumpings": 0,
+                "battingInnings": 1,
+                "battingPositionTotal": 10,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 49,
+                "bowling": 46,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 10
+            },
+            {
+              "id": "d167edd3",
+              "name": "SM Boland",
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
+              "stats": {
+                "runs": 63,
+                "ballsFaced": 231,
+                "dismissals": 6,
+                "legalBalls": 963,
+                "conceded": 432,
+                "wickets": 20,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 8,
+                "battingPositionTotal": 65,
+                "openingSpells": 1
+              },
+              "ratings": {
+                "batting": 45,
+                "bowling": 47,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 11
             },
             {
               "id": "fe366f34",
@@ -221,62 +356,35 @@
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 7
+              "startingXI": false,
+              "battingOrder": null
             },
             {
-              "id": "ded9240e",
-              "name": "PJ Cummins",
-              "lastPlayed": "2026-10-31",
-              "matches": 6,
-              "stats": {
-                "runs": 133,
-                "ballsFaced": 320,
-                "dismissals": 10,
-                "legalBalls": 1072,
-                "conceded": 555,
-                "wickets": 19,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 91,
-                "openingSpells": 2
-              },
-              "ratings": {
-                "batting": 45,
-                "bowling": 43,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 8
-            },
-            {
-              "id": "3fb19989",
-              "name": "MA Starc",
+              "id": "fa433be6",
+              "name": "M Labuschagne",
               "lastPlayed": "2026-10-31",
               "matches": 8,
               "stats": {
-                "runs": 116,
-                "ballsFaced": 267,
-                "dismissals": 12,
-                "legalBalls": 1428,
-                "conceded": 833,
-                "wickets": 40,
+                "runs": 298,
+                "ballsFaced": 565,
+                "dismissals": 15,
+                "legalBalls": 114,
+                "conceded": 72,
+                "wickets": 2,
                 "catches": 7,
                 "stumpings": 0,
-                "battingInnings": 13,
-                "battingPositionTotal": 120,
-                "openingSpells": 15
+                "battingInnings": 15,
+                "battingPositionTotal": 47,
+                "openingSpells": 0
               },
               "ratings": {
-                "batting": 43,
-                "bowling": 50,
+                "batting": 48,
+                "bowling": 48,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 9
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "96a6a7ad",
@@ -302,8 +410,8 @@
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 10
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "03806cf8",
@@ -327,33 +435,6 @@
                 "batting": 48,
                 "bowling": 47,
                 "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 11
-            },
-            {
-              "id": "d167edd3",
-              "name": "SM Boland",
-              "lastPlayed": "2026-10-22",
-              "matches": 4,
-              "stats": {
-                "runs": 63,
-                "ballsFaced": 226,
-                "dismissals": 6,
-                "legalBalls": 787,
-                "conceded": 351,
-                "wickets": 18,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 7,
-                "battingPositionTotal": 54,
-                "openingSpells": 1
-              },
-              "ratings": {
-                "batting": 46,
-                "bowling": 50,
-                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": false,
@@ -408,33 +489,6 @@
                 "batting": 49,
                 "bowling": 46,
                 "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "30a45b23",
-              "name": "SPD Smith",
-              "lastPlayed": "2026-10-22",
-              "matches": 6,
-              "stats": {
-                "runs": 423,
-                "ballsFaced": 775,
-                "dismissals": 10,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 14,
-                "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 50,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 51,
-                "bowling": null,
-                "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": false,
@@ -1155,7 +1209,7 @@
               "ratings": {
                 "batting": 61,
                 "bowling": 49,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
@@ -2293,43 +2347,43 @@
           "name": "New Zealand",
           "gameTeamId": 23,
           "logo": "assets/teams/nzl.png",
-          "latestMatch": "2026-12-01",
-          "latestMatchId": "1539443.json",
+          "latestMatch": "2026-12-13",
+          "latestMatchId": "1528711.json",
           "startingXI": [
             "e824e6ee",
             "df5a6881",
             "03521fd3",
+            "cb9b8664",
             "ba5e1069",
             "eade4650",
             "21e5f325",
             "9a46c4e5",
             "05b1aef8",
             "68c56d09",
-            "e84ac20c",
-            "dadbdb68"
+            "e84ac20c"
           ],
           "stale": false,
           "players": [
             {
               "id": "e824e6ee",
               "name": "TWM Latham",
-              "lastPlayed": "2026-12-01",
-              "matches": 7,
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
-                "runs": 494,
-                "ballsFaced": 849,
-                "dismissals": 13,
+                "runs": 496,
+                "ballsFaced": 852,
+                "dismissals": 14,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 11,
+                "catches": 14,
                 "stumpings": 0,
-                "battingInnings": 13,
-                "battingPositionTotal": 13,
+                "battingInnings": 14,
+                "battingPositionTotal": 14,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 49,
+                "batting": 47,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -2340,23 +2394,23 @@
             {
               "id": "df5a6881",
               "name": "DP Conway",
-              "lastPlayed": "2026-12-01",
-              "matches": 7,
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
-                "runs": 706,
-                "ballsFaced": 1250,
-                "dismissals": 13,
+                "runs": 774,
+                "ballsFaced": 1406,
+                "dismissals": 14,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 3,
                 "stumpings": 0,
-                "battingInnings": 13,
-                "battingPositionTotal": 26,
+                "battingInnings": 14,
+                "battingPositionTotal": 28,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 55,
+                "batting": 58,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -2367,23 +2421,23 @@
             {
               "id": "03521fd3",
               "name": "HM Nicholls",
-              "lastPlayed": "2026-12-01",
-              "matches": 4,
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
               "stats": {
-                "runs": 441,
-                "ballsFaced": 799,
-                "dismissals": 7,
+                "runs": 566,
+                "ballsFaced": 1076,
+                "dismissals": 8,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 1,
+                "catches": 2,
                 "stumpings": 0,
-                "battingInnings": 8,
-                "battingPositionTotal": 24,
+                "battingInnings": 9,
+                "battingPositionTotal": 27,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 73,
+                "batting": 81,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -2392,26 +2446,26 @@
               "battingOrder": 3
             },
             {
-              "id": "ba5e1069",
-              "name": "R Ravindra",
-              "lastPlayed": "2026-12-01",
-              "matches": 7,
+              "id": "cb9b8664",
+              "name": "W O'Rourke",
+              "lastPlayed": "2026-12-13",
+              "matches": 4,
               "stats": {
-                "runs": 629,
-                "ballsFaced": 1028,
-                "dismissals": 11,
-                "legalBalls": 114,
-                "conceded": 58,
-                "wickets": 3,
-                "catches": 2,
+                "runs": 23,
+                "ballsFaced": 112,
+                "dismissals": 5,
+                "legalBalls": 749,
+                "conceded": 381,
+                "wickets": 16,
+                "catches": 0,
                 "stumpings": 0,
-                "battingInnings": 13,
-                "battingPositionTotal": 54,
-                "openingSpells": 0
+                "battingInnings": 7,
+                "battingPositionTotal": 56,
+                "openingSpells": 2
               },
               "ratings": {
-                "batting": 59,
-                "bowling": 49,
+                "batting": 43,
+                "bowling": 48,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -2419,26 +2473,26 @@
               "battingOrder": 4
             },
             {
-              "id": "eade4650",
-              "name": "DJ Mitchell",
-              "lastPlayed": "2026-12-01",
-              "matches": 7,
+              "id": "ba5e1069",
+              "name": "R Ravindra",
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
-                "runs": 404,
-                "ballsFaced": 893,
-                "dismissals": 9,
-                "legalBalls": 84,
-                "conceded": 60,
-                "wickets": 1,
-                "catches": 13,
+                "runs": 641,
+                "ballsFaced": 1079,
+                "dismissals": 12,
+                "legalBalls": 390,
+                "conceded": 164,
+                "wickets": 6,
+                "catches": 2,
                 "stumpings": 0,
-                "battingInnings": 12,
-                "battingPositionTotal": 63,
+                "battingInnings": 14,
+                "battingPositionTotal": 59,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 69,
-                "bowling": 44,
+                "batting": 56,
+                "bowling": 46,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -2446,26 +2500,26 @@
               "battingOrder": 5
             },
             {
-              "id": "21e5f325",
-              "name": "TA Blundell",
-              "lastPlayed": "2026-12-01",
-              "matches": 7,
+              "id": "eade4650",
+              "name": "DJ Mitchell",
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
-                "runs": 436,
-                "ballsFaced": 847,
-                "dismissals": 12,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 20,
-                "stumpings": 1,
-                "battingInnings": 12,
-                "battingPositionTotal": 75,
+                "runs": 428,
+                "ballsFaced": 955,
+                "dismissals": 10,
+                "legalBalls": 103,
+                "conceded": 60,
+                "wickets": 1,
+                "catches": 15,
+                "stumpings": 0,
+                "battingInnings": 13,
+                "battingPositionTotal": 69,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 53,
-                "bowling": null,
+                "batting": 63,
+                "bowling": 45,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -2473,26 +2527,26 @@
               "battingOrder": 6
             },
             {
-              "id": "9a46c4e5",
-              "name": "GD Phillips",
-              "lastPlayed": "2026-12-01",
-              "matches": 5,
+              "id": "21e5f325",
+              "name": "TA Blundell",
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
-                "runs": 400,
-                "ballsFaced": 701,
-                "dismissals": 6,
-                "legalBalls": 258,
-                "conceded": 217,
-                "wickets": 4,
-                "catches": 4,
-                "stumpings": 0,
-                "battingInnings": 9,
-                "battingPositionTotal": 65,
+                "runs": 536,
+                "ballsFaced": 1040,
+                "dismissals": 13,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 22,
+                "stumpings": 1,
+                "battingInnings": 13,
+                "battingPositionTotal": 82,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 77,
-                "bowling": 39,
+                "batting": 60,
+                "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -2500,26 +2554,26 @@
               "battingOrder": 7
             },
             {
-              "id": "05b1aef8",
-              "name": "NG Smith",
-              "lastPlayed": "2026-12-01",
+              "id": "9a46c4e5",
+              "name": "GD Phillips",
+              "lastPlayed": "2026-12-13",
               "matches": 6,
               "stats": {
-                "runs": 125,
-                "ballsFaced": 228,
-                "dismissals": 9,
-                "legalBalls": 1096,
-                "conceded": 626,
-                "wickets": 28,
-                "catches": 5,
+                "runs": 479,
+                "ballsFaced": 855,
+                "dismissals": 7,
+                "legalBalls": 552,
+                "conceded": 315,
+                "wickets": 4,
+                "catches": 6,
                 "stumpings": 0,
-                "battingInnings": 9,
-                "battingPositionTotal": 74,
-                "openingSpells": 5
+                "battingInnings": 10,
+                "battingPositionTotal": 73,
+                "openingSpells": 0
               },
               "ratings": {
-                "batting": 48,
-                "bowling": 45,
+                "batting": 78,
+                "bowling": 40,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -2527,22 +2581,22 @@
               "battingOrder": 8
             },
             {
-              "id": "68c56d09",
-              "name": "KA Jamieson",
-              "lastPlayed": "2026-12-01",
-              "matches": 4,
+              "id": "05b1aef8",
+              "name": "NG Smith",
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
               "stats": {
-                "runs": 121,
-                "ballsFaced": 142,
-                "dismissals": 5,
-                "legalBalls": 815,
-                "conceded": 427,
-                "wickets": 15,
-                "catches": 2,
+                "runs": 163,
+                "ballsFaced": 293,
+                "dismissals": 10,
+                "legalBalls": 1401,
+                "conceded": 757,
+                "wickets": 31,
+                "catches": 6,
                 "stumpings": 0,
-                "battingInnings": 6,
-                "battingPositionTotal": 55,
-                "openingSpells": 7
+                "battingInnings": 10,
+                "battingPositionTotal": 83,
+                "openingSpells": 6
               },
               "ratings": {
                 "batting": 50,
@@ -2554,31 +2608,58 @@
               "battingOrder": 9
             },
             {
-              "id": "e84ac20c",
-              "name": "MJ Henry",
-              "lastPlayed": "2026-12-01",
-              "matches": 4,
+              "id": "68c56d09",
+              "name": "KA Jamieson",
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
               "stats": {
-                "runs": 26,
-                "ballsFaced": 74,
+                "runs": 131,
+                "ballsFaced": 149,
                 "dismissals": 6,
-                "legalBalls": 781,
-                "conceded": 354,
-                "wickets": 15,
-                "catches": 1,
+                "legalBalls": 1073,
+                "conceded": 565,
+                "wickets": 18,
+                "catches": 2,
                 "stumpings": 0,
-                "battingInnings": 6,
-                "battingPositionTotal": 62,
-                "openingSpells": 6
+                "battingInnings": 7,
+                "battingPositionTotal": 65,
+                "openingSpells": 9
               },
               "ratings": {
-                "batting": 48,
+                "batting": 51,
                 "bowling": 44,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
               "battingOrder": 10
+            },
+            {
+              "id": "e84ac20c",
+              "name": "MJ Henry",
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
+              "stats": {
+                "runs": 26,
+                "ballsFaced": 75,
+                "dismissals": 6,
+                "legalBalls": 853,
+                "conceded": 412,
+                "wickets": 16,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 7,
+                "battingPositionTotal": 73,
+                "openingSpells": 7
+              },
+              "ratings": {
+                "batting": 48,
+                "bowling": 43,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 11
             },
             {
               "id": "dadbdb68",
@@ -2604,8 +2685,8 @@
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 11
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "e4a0deae",
@@ -2651,33 +2732,6 @@
                 "battingInnings": 2,
                 "battingPositionTotal": 21,
                 "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": 48,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "cb9b8664",
-              "name": "W O'Rourke",
-              "lastPlayed": "2026-06-29",
-              "matches": 3,
-              "stats": {
-                "runs": 20,
-                "ballsFaced": 66,
-                "dismissals": 4,
-                "legalBalls": 485,
-                "conceded": 256,
-                "wickets": 10,
-                "catches": 0,
-                "stumpings": 0,
-                "battingInnings": 6,
-                "battingPositionTotal": 52,
-                "openingSpells": 2
               },
               "ratings": {
                 "batting": 49,
@@ -2736,33 +2790,6 @@
               "ratings": {
                 "batting": 49,
                 "bowling": 49,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "d027ba9f",
-              "name": "KS Williamson",
-              "lastPlayed": "2026-06-07",
-              "matches": 3,
-              "stats": {
-                "runs": 125,
-                "ballsFaced": 205,
-                "dismissals": 4,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 4,
-                "stumpings": 0,
-                "battingInnings": 5,
-                "battingPositionTotal": 16,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -5182,7 +5209,7 @@
           ]
         }
       ],
-      "latestMatch": "2026-12-01"
+      "latestMatch": "2026-12-13"
     },
     "ODI": {
       "teams": [
@@ -6636,49 +6663,319 @@
           "name": "Canada",
           "gameTeamId": 3,
           "logo": "assets/teams/can.png",
-          "latestMatch": "2026-12-12",
-          "latestMatchId": "1561113.json",
+          "latestMatch": "2026-12-14",
+          "latestMatchId": "1561116.json",
           "startingXI": [
             "d02c40ab",
-            "a6c17509",
+            "b507ce5d",
             "02802468",
             "c01d7726",
-            "6b75c2b1",
+            "f28a60e0",
             "82e81007",
+            "6b75c2b1",
+            "ddc87e83",
             "5bdeeed4",
             "ada72696",
-            "ddc87e83",
-            "14810ee7",
-            "5696c45d"
+            "14810ee7"
           ],
           "stale": false,
           "players": [
             {
               "id": "d02c40ab",
               "name": "YS Samra",
-              "lastPlayed": "2026-12-12",
-              "matches": 15,
+              "lastPlayed": "2026-12-14",
+              "matches": 16,
               "stats": {
-                "runs": 465,
-                "ballsFaced": 530,
-                "dismissals": 14,
+                "runs": 505,
+                "ballsFaced": 568,
+                "dismissals": 15,
                 "legalBalls": 36,
                 "conceded": 47,
                 "wickets": 1,
                 "catches": 3,
                 "stumpings": 0,
-                "battingInnings": 14,
-                "battingPositionTotal": 14,
+                "battingInnings": 15,
+                "battingPositionTotal": 15,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 54,
+                "batting": 55,
                 "bowling": 48,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
               "battingOrder": 1
+            },
+            {
+              "id": "b507ce5d",
+              "name": "Samit Gohel",
+              "lastPlayed": "2026-12-14",
+              "matches": 6,
+              "stats": {
+                "runs": 125,
+                "ballsFaced": 214,
+                "dismissals": 6,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 5,
+                "stumpings": 0,
+                "battingInnings": 6,
+                "battingPositionTotal": 17,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 43,
+                "bowling": null,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 2
+            },
+            {
+              "id": "02802468",
+              "name": "Ali Nadeem",
+              "lastPlayed": "2026-12-14",
+              "matches": 8,
+              "stats": {
+                "runs": 237,
+                "ballsFaced": 327,
+                "dismissals": 8,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 16,
+                "stumpings": 0,
+                "battingInnings": 8,
+                "battingPositionTotal": 22,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 52,
+                "bowling": null,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 3
+            },
+            {
+              "id": "c01d7726",
+              "name": "H Thaker",
+              "lastPlayed": "2026-12-14",
+              "matches": 15,
+              "stats": {
+                "runs": 340,
+                "ballsFaced": 572,
+                "dismissals": 14,
+                "legalBalls": 576,
+                "conceded": 435,
+                "wickets": 9,
+                "catches": 3,
+                "stumpings": 0,
+                "battingInnings": 14,
+                "battingPositionTotal": 66,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 43,
+                "bowling": 50,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 4
+            },
+            {
+              "id": "f28a60e0",
+              "name": "Saad Bin Zafar",
+              "lastPlayed": "2026-12-14",
+              "matches": 8,
+              "stats": {
+                "runs": 118,
+                "ballsFaced": 180,
+                "dismissals": 6,
+                "legalBalls": 348,
+                "conceded": 291,
+                "wickets": 3,
+                "catches": 5,
+                "stumpings": 0,
+                "battingInnings": 7,
+                "battingPositionTotal": 53,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 45,
+                "bowling": 44,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 5
+            },
+            {
+              "id": "82e81007",
+              "name": "Hamza Tariq",
+              "lastPlayed": "2026-12-14",
+              "matches": 9,
+              "stats": {
+                "runs": 185,
+                "ballsFaced": 200,
+                "dismissals": 7,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 5,
+                "stumpings": 3,
+                "battingInnings": 9,
+                "battingPositionTotal": 55,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 50,
+                "bowling": null,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 6
+            },
+            {
+              "id": "6b75c2b1",
+              "name": "NR Kirton",
+              "lastPlayed": "2026-12-14",
+              "matches": 10,
+              "stats": {
+                "runs": 291,
+                "ballsFaced": 337,
+                "dismissals": 7,
+                "legalBalls": 30,
+                "conceded": 31,
+                "wickets": 0,
+                "catches": 5,
+                "stumpings": 0,
+                "battingInnings": 9,
+                "battingPositionTotal": 55,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 66,
+                "bowling": 49,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 7
+            },
+            {
+              "id": "ddc87e83",
+              "name": "Sheel Patel",
+              "lastPlayed": "2026-12-14",
+              "matches": 8,
+              "stats": {
+                "runs": 75,
+                "ballsFaced": 98,
+                "dismissals": 6,
+                "legalBalls": 456,
+                "conceded": 314,
+                "wickets": 15,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 7,
+                "battingPositionTotal": 64,
+                "openingSpells": 1
+              },
+              "ratings": {
+                "batting": 47,
+                "bowling": 56,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 8
+            },
+            {
+              "id": "5bdeeed4",
+              "name": "Shivam Sharma",
+              "lastPlayed": "2026-12-14",
+              "matches": 4,
+              "stats": {
+                "runs": 5,
+                "ballsFaced": 19,
+                "dismissals": 2,
+                "legalBalls": 180,
+                "conceded": 149,
+                "wickets": 3,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 3,
+                "battingPositionTotal": 26,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 47,
+                "bowling": 51,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 9
+            },
+            {
+              "id": "ada72696",
+              "name": "Sukhjinder Singh",
+              "lastPlayed": "2026-12-14",
+              "matches": 11,
+              "stats": {
+                "runs": 97,
+                "ballsFaced": 156,
+                "dismissals": 7,
+                "legalBalls": 553,
+                "conceded": 356,
+                "wickets": 11,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 9,
+                "battingPositionTotal": 85,
+                "openingSpells": 1
+              },
+              "ratings": {
+                "batting": 45,
+                "bowling": 53,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 10
+            },
+            {
+              "id": "14810ee7",
+              "name": "Kaleem Sana",
+              "lastPlayed": "2026-12-14",
+              "matches": 14,
+              "stats": {
+                "runs": 79,
+                "ballsFaced": 78,
+                "dismissals": 8,
+                "legalBalls": 682,
+                "conceded": 572,
+                "wickets": 19,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 12,
+                "battingPositionTotal": 117,
+                "openingSpells": 13
+              },
+              "ratings": {
+                "batting": 48,
+                "bowling": 50,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 11
             },
             {
               "id": "a6c17509",
@@ -6704,224 +7001,8 @@
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 2
-            },
-            {
-              "id": "02802468",
-              "name": "Ali Nadeem",
-              "lastPlayed": "2026-12-12",
-              "matches": 7,
-              "stats": {
-                "runs": 236,
-                "ballsFaced": 324,
-                "dismissals": 7,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 15,
-                "stumpings": 0,
-                "battingInnings": 7,
-                "battingPositionTotal": 19,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 55,
-                "bowling": null,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 3
-            },
-            {
-              "id": "c01d7726",
-              "name": "H Thaker",
-              "lastPlayed": "2026-12-12",
-              "matches": 14,
-              "stats": {
-                "runs": 340,
-                "ballsFaced": 571,
-                "dismissals": 13,
-                "legalBalls": 576,
-                "conceded": 435,
-                "wickets": 9,
-                "catches": 3,
-                "stumpings": 0,
-                "battingInnings": 13,
-                "battingPositionTotal": 62,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 45,
-                "bowling": 50,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 4
-            },
-            {
-              "id": "6b75c2b1",
-              "name": "NR Kirton",
-              "lastPlayed": "2026-12-12",
-              "matches": 9,
-              "stats": {
-                "runs": 230,
-                "ballsFaced": 280,
-                "dismissals": 6,
-                "legalBalls": 30,
-                "conceded": 31,
-                "wickets": 0,
-                "catches": 4,
-                "stumpings": 0,
-                "battingInnings": 8,
-                "battingPositionTotal": 48,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 64,
-                "bowling": 49,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 5
-            },
-            {
-              "id": "82e81007",
-              "name": "Hamza Tariq",
-              "lastPlayed": "2026-12-12",
-              "matches": 8,
-              "stats": {
-                "runs": 137,
-                "ballsFaced": 136,
-                "dismissals": 6,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 5,
-                "stumpings": 3,
-                "battingInnings": 8,
-                "battingPositionTotal": 49,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": null,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 6
-            },
-            {
-              "id": "5bdeeed4",
-              "name": "Shivam Sharma",
-              "lastPlayed": "2026-12-12",
-              "matches": 3,
-              "stats": {
-                "runs": 5,
-                "ballsFaced": 12,
-                "dismissals": 1,
-                "legalBalls": 132,
-                "conceded": 114,
-                "wickets": 2,
-                "catches": 1,
-                "stumpings": 0,
-                "battingInnings": 2,
-                "battingPositionTotal": 17,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": 51,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 7
-            },
-            {
-              "id": "ada72696",
-              "name": "Sukhjinder Singh",
-              "lastPlayed": "2026-12-12",
-              "matches": 10,
-              "stats": {
-                "runs": 91,
-                "ballsFaced": 146,
-                "dismissals": 7,
-                "legalBalls": 493,
-                "conceded": 332,
-                "wickets": 10,
-                "catches": 1,
-                "stumpings": 0,
-                "battingInnings": 8,
-                "battingPositionTotal": 75,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 45,
-                "bowling": 52,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 8
-            },
-            {
-              "id": "ddc87e83",
-              "name": "Sheel Patel",
-              "lastPlayed": "2026-12-12",
-              "matches": 7,
-              "stats": {
-                "runs": 66,
-                "ballsFaced": 80,
-                "dismissals": 5,
-                "legalBalls": 396,
-                "conceded": 266,
-                "wickets": 13,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 6,
-                "battingPositionTotal": 56,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 48,
-                "bowling": 56,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 9
-            },
-            {
-              "id": "14810ee7",
-              "name": "Kaleem Sana",
-              "lastPlayed": "2026-12-12",
-              "matches": 13,
-              "stats": {
-                "runs": 79,
-                "ballsFaced": 77,
-                "dismissals": 7,
-                "legalBalls": 652,
-                "conceded": 530,
-                "wickets": 18,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 106,
-                "openingSpells": 13
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": 51,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 10
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "5696c45d",
@@ -6947,8 +7028,8 @@
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 11
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "e6ec6b42",
@@ -6972,33 +7053,6 @@
                 "batting": 46,
                 "bowling": null,
                 "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "b507ce5d",
-              "name": "Samit Gohel",
-              "lastPlayed": "2026-12-07",
-              "matches": 5,
-              "stats": {
-                "runs": 123,
-                "ballsFaced": 206,
-                "dismissals": 5,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 5,
-                "stumpings": 0,
-                "battingInnings": 5,
-                "battingPositionTotal": 15,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 44,
-                "bowling": null,
-                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": false,
@@ -7106,33 +7160,6 @@
               "ratings": {
                 "batting": 49,
                 "bowling": null,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "f28a60e0",
-              "name": "Saad Bin Zafar",
-              "lastPlayed": "2026-08-13",
-              "matches": 7,
-              "stats": {
-                "runs": 100,
-                "ballsFaced": 119,
-                "dismissals": 5,
-                "legalBalls": 306,
-                "conceded": 242,
-                "wickets": 3,
-                "catches": 4,
-                "stumpings": 0,
-                "battingInnings": 6,
-                "battingPositionTotal": 48,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 50,
-                "bowling": 48,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -7735,43 +7762,43 @@
           "name": "India",
           "gameTeamId": 13,
           "logo": "assets/teams/ind.png",
-          "latestMatch": "2026-11-15",
-          "latestMatchId": "1539441.json",
+          "latestMatch": "2026-12-13",
+          "latestMatchId": "1529235.json",
           "startingXI": [
             "740742ef",
-            "45a43fe2",
+            "b4b99816",
             "ba607b88",
-            "85ec8e33",
-            "2e171977",
             "752f7486",
-            "fffa744b",
-            "7c3c0337",
-            "4b31f3a3",
-            "2f49c897",
-            "244048f6"
+            "b17e2f24",
+            "fe93fd9d",
+            "aad0c365",
+            "99258814",
+            "244048f6",
+            "8d2c70ad",
+            "462411b3"
           ],
           "stale": false,
           "players": [
             {
               "id": "740742ef",
               "name": "RG Sharma",
-              "lastPlayed": "2026-11-15",
-              "matches": 13,
+              "lastPlayed": "2026-12-13",
+              "matches": 14,
               "stats": {
-                "runs": 491,
-                "ballsFaced": 501,
-                "dismissals": 13,
+                "runs": 607,
+                "ballsFaced": 609,
+                "dismissals": 14,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 8,
                 "stumpings": 0,
-                "battingInnings": 13,
-                "battingPositionTotal": 13,
+                "battingInnings": 14,
+                "battingPositionTotal": 14,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 55,
+                "batting": 62,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -7780,27 +7807,27 @@
               "battingOrder": 1
             },
             {
-              "id": "45a43fe2",
-              "name": "RD Gaikwad",
-              "lastPlayed": "2026-11-15",
-              "matches": 5,
+              "id": "b4b99816",
+              "name": "Shubman Gill",
+              "lastPlayed": "2026-12-13",
+              "matches": 12,
               "stats": {
-                "runs": 124,
-                "ballsFaced": 165,
-                "dismissals": 3,
+                "runs": 696,
+                "ballsFaced": 642,
+                "dismissals": 10,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 2,
+                "catches": 1,
                 "stumpings": 0,
-                "battingInnings": 5,
-                "battingPositionTotal": 16,
+                "battingInnings": 12,
+                "battingPositionTotal": 24,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 51,
+                "batting": 65,
                 "bowling": null,
-                "confidence": "limited",
+                "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
@@ -7809,100 +7836,46 @@
             {
               "id": "ba607b88",
               "name": "V Kohli",
-              "lastPlayed": "2026-11-15",
-              "matches": 13,
+              "lastPlayed": "2026-12-13",
+              "matches": 14,
               "stats": {
-                "runs": 638,
-                "ballsFaced": 537,
-                "dismissals": 12,
+                "runs": 774,
+                "ballsFaced": 633,
+                "dismissals": 13,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 6,
                 "stumpings": 0,
-                "battingInnings": 13,
-                "battingPositionTotal": 39,
+                "battingInnings": 14,
+                "battingPositionTotal": 42,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 59,
+                "batting": 70,
                 "bowling": null,
-                "confidence": "limited",
+                "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
               "battingOrder": 3
             },
             {
-              "id": "85ec8e33",
-              "name": "SS Iyer",
-              "lastPlayed": "2026-11-15",
-              "matches": 10,
-              "stats": {
-                "runs": 228,
-                "ballsFaced": 287,
-                "dismissals": 10,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 3,
-                "stumpings": 0,
-                "battingInnings": 10,
-                "battingPositionTotal": 42,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 48,
-                "bowling": null,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 4
-            },
-            {
-              "id": "2e171977",
-              "name": "AR Patel",
-              "lastPlayed": "2026-11-15",
-              "matches": 7,
-              "stats": {
-                "runs": 134,
-                "ballsFaced": 170,
-                "dismissals": 6,
-                "legalBalls": 354,
-                "conceded": 265,
-                "wickets": 11,
-                "catches": 0,
-                "stumpings": 0,
-                "battingInnings": 7,
-                "battingPositionTotal": 42,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 47,
-                "bowling": 55,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 5
-            },
-            {
               "id": "752f7486",
               "name": "Ishan Kishan",
-              "lastPlayed": "2026-11-15",
-              "matches": 4,
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
               "stats": {
-                "runs": 88,
-                "ballsFaced": 131,
-                "dismissals": 4,
+                "runs": 114,
+                "ballsFaced": 158,
+                "dismissals": 5,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 7,
                 "stumpings": 2,
-                "battingInnings": 4,
-                "battingPositionTotal": 19,
+                "battingInnings": 5,
+                "battingPositionTotal": 23,
                 "openingSpells": 0
               },
               "ratings": {
@@ -7912,7 +7885,196 @@
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
+              "battingOrder": 4
+            },
+            {
+              "id": "b17e2f24",
+              "name": "KL Rahul",
+              "lastPlayed": "2026-12-13",
+              "matches": 11,
+              "stats": {
+                "runs": 327,
+                "ballsFaced": 276,
+                "dismissals": 4,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 10,
+                "stumpings": 1,
+                "battingInnings": 9,
+                "battingPositionTotal": 50,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 64,
+                "bowling": null,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 5
+            },
+            {
+              "id": "fe93fd9d",
+              "name": "RA Jadeja",
+              "lastPlayed": "2026-12-13",
+              "matches": 6,
+              "stats": {
+                "runs": 68,
+                "ballsFaced": 93,
+                "dismissals": 4,
+                "legalBalls": 294,
+                "conceded": 307,
+                "wickets": 2,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 4,
+                "battingPositionTotal": 24,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 50,
+                "bowling": 44,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
               "battingOrder": 6
+            },
+            {
+              "id": "aad0c365",
+              "name": "Nithish Kumar Reddy",
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
+              "stats": {
+                "runs": 84,
+                "ballsFaced": 98,
+                "dismissals": 4,
+                "legalBalls": 144,
+                "conceded": 195,
+                "wickets": 1,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 4,
+                "battingPositionTotal": 27,
+                "openingSpells": 1
+              },
+              "ratings": {
+                "batting": 48,
+                "bowling": 41,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 7
+            },
+            {
+              "id": "99258814",
+              "name": "Gurnoor Brar",
+              "lastPlayed": "2026-12-13",
+              "matches": 10,
+              "stats": {
+                "runs": 46,
+                "ballsFaced": 54,
+                "dismissals": 3,
+                "legalBalls": 573,
+                "conceded": 668,
+                "wickets": 18,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 5,
+                "battingPositionTotal": 44,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 49,
+                "bowling": 48,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 8
+            },
+            {
+              "id": "244048f6",
+              "name": "Arshdeep Singh",
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
+              "stats": {
+                "runs": 33,
+                "ballsFaced": 21,
+                "dismissals": 2,
+                "legalBalls": 384,
+                "conceded": 371,
+                "wickets": 11,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 5,
+                "battingPositionTotal": 51,
+                "openingSpells": 7
+              },
+              "ratings": {
+                "batting": 50,
+                "bowling": 48,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 9
+            },
+            {
+              "id": "8d2c70ad",
+              "name": "Kuldeep Yadav",
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
+              "stats": {
+                "runs": 7,
+                "ballsFaced": 8,
+                "dismissals": 2,
+                "legalBalls": 438,
+                "conceded": 501,
+                "wickets": 10,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 3,
+                "battingPositionTotal": 29,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 49,
+                "bowling": 42,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 10
+            },
+            {
+              "id": "462411b3",
+              "name": "JJ Bumrah",
+              "lastPlayed": "2026-12-13",
+              "matches": 3,
+              "stats": {
+                "runs": 20,
+                "ballsFaced": 14,
+                "dismissals": 1,
+                "legalBalls": 168,
+                "conceded": 125,
+                "wickets": 3,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 2,
+                "battingPositionTotal": 21,
+                "openingSpells": 3
+              },
+              "ratings": {
+                "batting": 50,
+                "bowling": 49,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 11
             },
             {
               "id": "fffa744b",
@@ -7938,8 +8100,35 @@
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 7
+              "startingXI": false,
+              "battingOrder": null
+            },
+            {
+              "id": "85ec8e33",
+              "name": "SS Iyer",
+              "lastPlayed": "2026-11-15",
+              "matches": 10,
+              "stats": {
+                "runs": 228,
+                "ballsFaced": 287,
+                "dismissals": 10,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 3,
+                "stumpings": 0,
+                "battingInnings": 10,
+                "battingPositionTotal": 42,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 48,
+                "bowling": null,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "7c3c0337",
@@ -7965,8 +8154,8 @@
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 8
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "4b31f3a3",
@@ -7992,8 +8181,35 @@
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 9
+              "startingXI": false,
+              "battingOrder": null
+            },
+            {
+              "id": "45a43fe2",
+              "name": "RD Gaikwad",
+              "lastPlayed": "2026-11-15",
+              "matches": 5,
+              "stats": {
+                "runs": 124,
+                "ballsFaced": 165,
+                "dismissals": 3,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 5,
+                "battingPositionTotal": 16,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 51,
+                "bowling": null,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "2f49c897",
@@ -8019,85 +8235,31 @@
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 10
-            },
-            {
-              "id": "244048f6",
-              "name": "Arshdeep Singh",
-              "lastPlayed": "2026-11-15",
-              "matches": 6,
-              "stats": {
-                "runs": 33,
-                "ballsFaced": 15,
-                "dismissals": 1,
-                "legalBalls": 342,
-                "conceded": 306,
-                "wickets": 11,
-                "catches": 1,
-                "stumpings": 0,
-                "battingInnings": 4,
-                "battingPositionTotal": 42,
-                "openingSpells": 6
-              },
-              "ratings": {
-                "batting": 51,
-                "bowling": 53,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 11
-            },
-            {
-              "id": "99258814",
-              "name": "Gurnoor Brar",
-              "lastPlayed": "2026-11-13",
-              "matches": 9,
-              "stats": {
-                "runs": 35,
-                "ballsFaced": 48,
-                "dismissals": 2,
-                "legalBalls": 525,
-                "conceded": 588,
-                "wickets": 16,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 4,
-                "battingPositionTotal": 36,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 48,
-                "bowling": 50,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
               "startingXI": false,
               "battingOrder": null
             },
             {
-              "id": "8d2c70ad",
-              "name": "Kuldeep Yadav",
-              "lastPlayed": "2026-11-13",
+              "id": "2e171977",
+              "name": "AR Patel",
+              "lastPlayed": "2026-11-15",
               "matches": 7,
               "stats": {
-                "runs": 6,
-                "ballsFaced": 7,
-                "dismissals": 2,
-                "legalBalls": 378,
-                "conceded": 422,
-                "wickets": 10,
-                "catches": 2,
+                "runs": 134,
+                "ballsFaced": 170,
+                "dismissals": 6,
+                "legalBalls": 354,
+                "conceded": 265,
+                "wickets": 11,
+                "catches": 0,
                 "stumpings": 0,
-                "battingInnings": 2,
-                "battingPositionTotal": 19,
+                "battingInnings": 7,
+                "battingPositionTotal": 42,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 49,
-                "bowling": 46,
-                "confidence": "limited",
+                "batting": 47,
+                "bowling": 55,
+                "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": false,
@@ -8131,114 +8293,6 @@
               "battingOrder": null
             },
             {
-              "id": "b4b99816",
-              "name": "Shubman Gill",
-              "lastPlayed": "2026-11-07",
-              "matches": 11,
-              "stats": {
-                "runs": 694,
-                "ballsFaced": 635,
-                "dismissals": 9,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 1,
-                "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 22,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 73,
-                "bowling": null,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "b17e2f24",
-              "name": "KL Rahul",
-              "lastPlayed": "2026-11-07",
-              "matches": 10,
-              "stats": {
-                "runs": 313,
-                "ballsFaced": 260,
-                "dismissals": 3,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 9,
-                "stumpings": 1,
-                "battingInnings": 8,
-                "battingPositionTotal": 45,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 65,
-                "bowling": null,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "aad0c365",
-              "name": "Nithish Kumar Reddy",
-              "lastPlayed": "2026-10-03",
-              "matches": 4,
-              "stats": {
-                "runs": 82,
-                "ballsFaced": 94,
-                "dismissals": 3,
-                "legalBalls": 131,
-                "conceded": 161,
-                "wickets": 1,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 3,
-                "battingPositionTotal": 20,
-                "openingSpells": 1
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": 46,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "fe93fd9d",
-              "name": "RA Jadeja",
-              "lastPlayed": "2026-09-30",
-              "matches": 5,
-              "stats": {
-                "runs": 43,
-                "ballsFaced": 65,
-                "dismissals": 3,
-                "legalBalls": 258,
-                "conceded": 270,
-                "wickets": 2,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 3,
-                "battingPositionTotal": 18,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 50,
-                "bowling": 46,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
               "id": "85e0cf10",
               "name": "M Prasidh Krishna",
               "lastPlayed": "2026-09-30",
@@ -8258,33 +8312,6 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 48,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "80b2fb19",
-              "name": "Prince Yadav",
-              "lastPlayed": "2026-07-19",
-              "matches": 1,
-              "stats": {
-                "runs": 0,
-                "ballsFaced": 0,
-                "dismissals": 0,
-                "legalBalls": 60,
-                "conceded": 79,
-                "wickets": 1,
-                "catches": 0,
-                "stumpings": 0,
-                "battingInnings": 0,
-                "battingPositionTotal": 0,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": null,
                 "bowling": 48,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -9100,17 +9127,17 @@
           "name": "Namibia",
           "gameTeamId": 20,
           "logo": "assets/teams/nam.png",
-          "latestMatch": "2026-12-12",
-          "latestMatchId": "1561113.json",
+          "latestMatch": "2026-12-14",
+          "latestMatchId": "1561117.json",
           "startingXI": [
             "7eb36269",
             "8bd9fd13",
             "3c87f0c3",
             "95a5e066",
-            "c51add25",
             "8716233e",
+            "c51add25",
             "bb134e5c",
-            "cc9989f9",
+            "f1a042e5",
             "0abb2525",
             "e85d03d6",
             "537021f5"
@@ -9120,23 +9147,23 @@
             {
               "id": "7eb36269",
               "name": "M van Lingen",
-              "lastPlayed": "2026-12-12",
-              "matches": 17,
+              "lastPlayed": "2026-12-14",
+              "matches": 18,
               "stats": {
-                "runs": 596,
-                "ballsFaced": 689,
-                "dismissals": 16,
+                "runs": 619,
+                "ballsFaced": 714,
+                "dismissals": 17,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 8,
+                "catches": 10,
                 "stumpings": 0,
-                "battingInnings": 16,
-                "battingPositionTotal": 16,
+                "battingInnings": 17,
+                "battingPositionTotal": 17,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 60,
+                "batting": 59,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -9147,23 +9174,23 @@
             {
               "id": "8bd9fd13",
               "name": "L Steenkamp",
-              "lastPlayed": "2026-12-12",
+              "lastPlayed": "2026-12-14",
               "matches": 20,
               "stats": {
-                "runs": 741,
-                "ballsFaced": 945,
-                "dismissals": 18,
+                "runs": 835,
+                "ballsFaced": 1014,
+                "dismissals": 19,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 12,
                 "stumpings": 0,
-                "battingInnings": 19,
-                "battingPositionTotal": 49,
+                "battingInnings": 20,
+                "battingPositionTotal": 51,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 60,
+                "batting": 64,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -9174,12 +9201,12 @@
             {
               "id": "3c87f0c3",
               "name": "JN Frylinck",
-              "lastPlayed": "2026-12-12",
+              "lastPlayed": "2026-12-14",
               "matches": 20,
               "stats": {
-                "runs": 698,
-                "ballsFaced": 866,
-                "dismissals": 17,
+                "runs": 631,
+                "ballsFaced": 787,
+                "dismissals": 18,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
@@ -9190,7 +9217,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 57,
+                "batting": 55,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -9201,24 +9228,24 @@
             {
               "id": "95a5e066",
               "name": "MG Erasmus",
-              "lastPlayed": "2026-12-12",
+              "lastPlayed": "2026-12-14",
               "matches": 20,
               "stats": {
-                "runs": 688,
-                "ballsFaced": 714,
+                "runs": 707,
+                "ballsFaced": 744,
                 "dismissals": 15,
-                "legalBalls": 325,
-                "conceded": 322,
-                "wickets": 8,
-                "catches": 13,
+                "legalBalls": 349,
+                "conceded": 347,
+                "wickets": 9,
+                "catches": 12,
                 "stumpings": 0,
-                "battingInnings": 18,
-                "battingPositionTotal": 81,
+                "battingInnings": 19,
+                "battingPositionTotal": 85,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 61,
-                "bowling": 48,
+                "batting": 62,
+                "bowling": 49,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -9226,21 +9253,48 @@
               "battingOrder": 4
             },
             {
+              "id": "8716233e",
+              "name": "ZE Green",
+              "lastPlayed": "2026-12-14",
+              "matches": 20,
+              "stats": {
+                "runs": 200,
+                "ballsFaced": 241,
+                "dismissals": 12,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 26,
+                "stumpings": 1,
+                "battingInnings": 15,
+                "battingPositionTotal": 97,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 46,
+                "bowling": null,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 5
+            },
+            {
               "id": "c51add25",
               "name": "MB Kruger",
-              "lastPlayed": "2026-12-12",
-              "matches": 17,
+              "lastPlayed": "2026-12-14",
+              "matches": 18,
               "stats": {
-                "runs": 362,
-                "ballsFaced": 533,
+                "runs": 370,
+                "ballsFaced": 548,
                 "dismissals": 15,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 5,
                 "stumpings": 0,
-                "battingInnings": 17,
-                "battingPositionTotal": 48,
+                "battingInnings": 18,
+                "battingPositionTotal": 54,
                 "openingSpells": 0
               },
               "ratings": {
@@ -9250,51 +9304,24 @@
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
-              "battingOrder": 5
-            },
-            {
-              "id": "8716233e",
-              "name": "ZE Green",
-              "lastPlayed": "2026-12-12",
-              "matches": 20,
-              "stats": {
-                "runs": 196,
-                "ballsFaced": 225,
-                "dismissals": 11,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 24,
-                "stumpings": 1,
-                "battingInnings": 14,
-                "battingPositionTotal": 92,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 48,
-                "bowling": null,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
               "battingOrder": 6
             },
             {
               "id": "bb134e5c",
               "name": "JJ Smit",
-              "lastPlayed": "2026-12-12",
+              "lastPlayed": "2026-12-14",
               "matches": 20,
               "stats": {
-                "runs": 194,
-                "ballsFaced": 230,
-                "dismissals": 11,
-                "legalBalls": 1024,
-                "conceded": 697,
-                "wickets": 33,
-                "catches": 3,
+                "runs": 192,
+                "ballsFaced": 225,
+                "dismissals": 10,
+                "legalBalls": 1012,
+                "conceded": 671,
+                "wickets": 34,
+                "catches": 4,
                 "stumpings": 0,
-                "battingInnings": 15,
-                "battingPositionTotal": 104,
+                "battingInnings": 14,
+                "battingPositionTotal": 97,
                 "openingSpells": 18
               },
               "ratings": {
@@ -9305,6 +9332,114 @@
               },
               "startingXI": true,
               "battingOrder": 7
+            },
+            {
+              "id": "f1a042e5",
+              "name": "WP Myburgh",
+              "lastPlayed": "2026-12-14",
+              "matches": 6,
+              "stats": {
+                "runs": 79,
+                "ballsFaced": 176,
+                "dismissals": 4,
+                "legalBalls": 77,
+                "conceded": 72,
+                "wickets": 4,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 5,
+                "battingPositionTotal": 11,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 47,
+                "bowling": 54,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 8
+            },
+            {
+              "id": "0abb2525",
+              "name": "M Heingo",
+              "lastPlayed": "2026-12-14",
+              "matches": 12,
+              "stats": {
+                "runs": 28,
+                "ballsFaced": 14,
+                "dismissals": 1,
+                "legalBalls": 493,
+                "conceded": 475,
+                "wickets": 13,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 3,
+                "battingPositionTotal": 31,
+                "openingSpells": 1
+              },
+              "ratings": {
+                "batting": 51,
+                "bowling": 50,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 9
+            },
+            {
+              "id": "e85d03d6",
+              "name": "BM Scholtz",
+              "lastPlayed": "2026-12-14",
+              "matches": 20,
+              "stats": {
+                "runs": 18,
+                "ballsFaced": 35,
+                "dismissals": 3,
+                "legalBalls": 963,
+                "conceded": 638,
+                "wickets": 23,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 8,
+                "battingPositionTotal": 79,
+                "openingSpells": 6
+              },
+              "ratings": {
+                "batting": 48,
+                "bowling": 55,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 10
+            },
+            {
+              "id": "537021f5",
+              "name": "JT Brassell",
+              "lastPlayed": "2026-12-14",
+              "matches": 20,
+              "stats": {
+                "runs": 22,
+                "ballsFaced": 54,
+                "dismissals": 3,
+                "legalBalls": 976,
+                "conceded": 894,
+                "wickets": 33,
+                "catches": 7,
+                "stumpings": 0,
+                "battingInnings": 7,
+                "battingPositionTotal": 74,
+                "openingSpells": 4
+              },
+              "ratings": {
+                "batting": 46,
+                "bowling": 53,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 11
             },
             {
               "id": "cc9989f9",
@@ -9330,89 +9465,8 @@
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 8
-            },
-            {
-              "id": "0abb2525",
-              "name": "M Heingo",
-              "lastPlayed": "2026-12-12",
-              "matches": 11,
-              "stats": {
-                "runs": 28,
-                "ballsFaced": 14,
-                "dismissals": 1,
-                "legalBalls": 457,
-                "conceded": 446,
-                "wickets": 12,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 3,
-                "battingPositionTotal": 31,
-                "openingSpells": 1
-              },
-              "ratings": {
-                "batting": 51,
-                "bowling": 50,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 9
-            },
-            {
-              "id": "e85d03d6",
-              "name": "BM Scholtz",
-              "lastPlayed": "2026-12-12",
-              "matches": 20,
-              "stats": {
-                "runs": 19,
-                "ballsFaced": 36,
-                "dismissals": 3,
-                "legalBalls": 969,
-                "conceded": 651,
-                "wickets": 20,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 9,
-                "battingPositionTotal": 88,
-                "openingSpells": 5
-              },
-              "ratings": {
-                "batting": 48,
-                "bowling": 54,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 10
-            },
-            {
-              "id": "537021f5",
-              "name": "JT Brassell",
-              "lastPlayed": "2026-12-12",
-              "matches": 20,
-              "stats": {
-                "runs": 22,
-                "ballsFaced": 54,
-                "dismissals": 3,
-                "legalBalls": 976,
-                "conceded": 908,
-                "wickets": 33,
-                "catches": 8,
-                "stumpings": 0,
-                "battingInnings": 7,
-                "battingPositionTotal": 74,
-                "openingSpells": 4
-              },
-              "ratings": {
-                "batting": 46,
-                "bowling": 51,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 11
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "75be3b2a",
@@ -9489,33 +9543,6 @@
               "ratings": {
                 "batting": 50,
                 "bowling": 54,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "f1a042e5",
-              "name": "WP Myburgh",
-              "lastPlayed": "2026-11-01",
-              "matches": 5,
-              "stats": {
-                "runs": 79,
-                "ballsFaced": 176,
-                "dismissals": 4,
-                "legalBalls": 54,
-                "conceded": 45,
-                "wickets": 2,
-                "catches": 1,
-                "stumpings": 0,
-                "battingInnings": 5,
-                "battingPositionTotal": 11,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 47,
-                "bowling": 51,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -10426,7 +10453,7 @@
               "ratings": {
                 "batting": 48,
                 "bowling": 55,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
@@ -11924,7 +11951,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 72,
+                "batting": 71,
                 "bowling": 51,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12060,7 +12087,7 @@
               },
               "ratings": {
                 "batting": null,
-                "bowling": 49,
+                "bowling": 50,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -12113,7 +12140,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 76,
+                "batting": 75,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12316,43 +12343,43 @@
           "name": "Sri Lanka",
           "gameTeamId": 32,
           "logo": "assets/teams/sri.png",
-          "latestMatch": "2026-10-31",
-          "latestMatchId": "1550719.json",
+          "latestMatch": "2026-12-13",
+          "latestMatchId": "1529235.json",
           "startingXI": [
+            "8ee36b18",
             "9550470d",
-            "08548b13",
             "5d1e7582",
             "c1fdfb46",
-            "3ff033bb",
             "84212ffb",
-            "c05f9d20",
+            "3ff033bb",
+            "a97c8ec2",
             "736123bb",
-            "f24c6701",
+            "327b58d3",
             "de3d549a",
             "de7d833e"
           ],
-          "stale": true,
+          "stale": false,
           "players": [
             {
-              "id": "9550470d",
-              "name": "WIA Fernando",
-              "lastPlayed": "2026-10-31",
-              "matches": 5,
+              "id": "8ee36b18",
+              "name": "P Nissanka",
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
-                "runs": 204,
-                "ballsFaced": 208,
-                "dismissals": 5,
+                "runs": 238,
+                "ballsFaced": 282,
+                "dismissals": 8,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 0,
+                "catches": 1,
                 "stumpings": 0,
-                "battingInnings": 5,
-                "battingPositionTotal": 9,
+                "battingInnings": 8,
+                "battingPositionTotal": 8,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 56,
+                "batting": 48,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12361,26 +12388,26 @@
               "battingOrder": 1
             },
             {
-              "id": "08548b13",
-              "name": "PHKD Mendis",
-              "lastPlayed": "2026-10-31",
-              "matches": 9,
+              "id": "9550470d",
+              "name": "WIA Fernando",
+              "lastPlayed": "2026-12-13",
+              "matches": 6,
               "stats": {
-                "runs": 351,
-                "ballsFaced": 389,
-                "dismissals": 8,
-                "legalBalls": 24,
-                "conceded": 36,
+                "runs": 243,
+                "ballsFaced": 234,
+                "dismissals": 6,
+                "legalBalls": 0,
+                "conceded": 0,
                 "wickets": 0,
-                "catches": 4,
+                "catches": 1,
                 "stumpings": 0,
-                "battingInnings": 9,
-                "battingPositionTotal": 14,
+                "battingInnings": 6,
+                "battingPositionTotal": 11,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 61,
-                "bowling": 47,
+                "batting": 58,
+                "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -12390,23 +12417,23 @@
             {
               "id": "5d1e7582",
               "name": "BKG Mendis",
-              "lastPlayed": "2026-10-31",
-              "matches": 12,
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
-                "runs": 532,
-                "ballsFaced": 542,
-                "dismissals": 11,
+                "runs": 655,
+                "ballsFaced": 637,
+                "dismissals": 12,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 6,
+                "catches": 8,
                 "stumpings": 3,
-                "battingInnings": 12,
-                "battingPositionTotal": 36,
+                "battingInnings": 13,
+                "battingPositionTotal": 39,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 57,
+                "batting": 67,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12417,23 +12444,23 @@
             {
               "id": "c1fdfb46",
               "name": "P Rathnayake",
-              "lastPlayed": "2026-10-31",
-              "matches": 12,
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
-                "runs": 692,
-                "ballsFaced": 636,
-                "dismissals": 11,
+                "runs": 811,
+                "ballsFaced": 723,
+                "dismissals": 12,
                 "legalBalls": 6,
                 "conceded": 12,
                 "wickets": 0,
                 "catches": 7,
                 "stumpings": 0,
-                "battingInnings": 12,
-                "battingPositionTotal": 54,
+                "battingInnings": 13,
+                "battingPositionTotal": 58,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 76,
+                "batting": 84,
                 "bowling": 50,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12442,26 +12469,26 @@
               "battingOrder": 4
             },
             {
-              "id": "3ff033bb",
-              "name": "MD Shanaka",
-              "lastPlayed": "2026-10-31",
-              "matches": 5,
+              "id": "84212ffb",
+              "name": "J Liyanage",
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
-                "runs": 146,
-                "ballsFaced": 88,
-                "dismissals": 4,
-                "legalBalls": 162,
-                "conceded": 221,
-                "wickets": 1,
-                "catches": 1,
+                "runs": 356,
+                "ballsFaced": 328,
+                "dismissals": 9,
+                "legalBalls": 90,
+                "conceded": 106,
+                "wickets": 2,
+                "catches": 6,
                 "stumpings": 0,
-                "battingInnings": 4,
-                "battingPositionTotal": 22,
-                "openingSpells": 0
+                "battingInnings": 12,
+                "battingPositionTotal": 71,
+                "openingSpells": 1
               },
               "ratings": {
-                "batting": 58,
-                "bowling": 39,
+                "batting": 60,
+                "bowling": 46,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -12469,26 +12496,26 @@
               "battingOrder": 5
             },
             {
-              "id": "84212ffb",
-              "name": "J Liyanage",
-              "lastPlayed": "2026-10-31",
-              "matches": 12,
+              "id": "3ff033bb",
+              "name": "MD Shanaka",
+              "lastPlayed": "2026-12-13",
+              "matches": 6,
               "stats": {
-                "runs": 333,
-                "ballsFaced": 310,
-                "dismissals": 9,
-                "legalBalls": 90,
-                "conceded": 106,
-                "wickets": 2,
-                "catches": 6,
+                "runs": 172,
+                "ballsFaced": 101,
+                "dismissals": 4,
+                "legalBalls": 174,
+                "conceded": 228,
+                "wickets": 1,
+                "catches": 1,
                 "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 66,
-                "openingSpells": 1
+                "battingInnings": 5,
+                "battingPositionTotal": 28,
+                "openingSpells": 0
               },
               "ratings": {
-                "batting": 57,
-                "bowling": 46,
+                "batting": 62,
+                "bowling": 39,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -12496,26 +12523,26 @@
               "battingOrder": 6
             },
             {
-              "id": "c05f9d20",
-              "name": "SSD Arachchige",
-              "lastPlayed": "2026-10-31",
-              "matches": 5,
+              "id": "a97c8ec2",
+              "name": "PWH de Silva",
+              "lastPlayed": "2026-12-13",
+              "matches": 3,
               "stats": {
-                "runs": 61,
-                "ballsFaced": 49,
-                "dismissals": 4,
-                "legalBalls": 54,
-                "conceded": 59,
-                "wickets": 2,
-                "catches": 3,
+                "runs": 16,
+                "ballsFaced": 9,
+                "dismissals": 2,
+                "legalBalls": 180,
+                "conceded": 177,
+                "wickets": 3,
+                "catches": 0,
                 "stumpings": 0,
-                "battingInnings": 4,
-                "battingPositionTotal": 26,
+                "battingInnings": 2,
+                "battingPositionTotal": 16,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 51,
-                "bowling": 50,
+                "batting": 50,
+                "bowling": 47,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -12525,15 +12552,15 @@
             {
               "id": "736123bb",
               "name": "DN Wellalage",
-              "lastPlayed": "2026-10-31",
-              "matches": 10,
+              "lastPlayed": "2026-12-13",
+              "matches": 11,
               "stats": {
                 "runs": 145,
                 "ballsFaced": 127,
                 "dismissals": 7,
-                "legalBalls": 546,
-                "conceded": 504,
-                "wickets": 10,
+                "legalBalls": 606,
+                "conceded": 568,
+                "wickets": 11,
                 "catches": 6,
                 "stumpings": 0,
                 "battingInnings": 9,
@@ -12542,12 +12569,93 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 46,
+                "bowling": 45,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
               "battingOrder": 8
+            },
+            {
+              "id": "327b58d3",
+              "name": "PVD Chameera",
+              "lastPlayed": "2026-12-13",
+              "matches": 3,
+              "stats": {
+                "runs": 7,
+                "ballsFaced": 19,
+                "dismissals": 0,
+                "legalBalls": 162,
+                "conceded": 189,
+                "wickets": 7,
+                "catches": 0,
+                "stumpings": 0,
+                "battingInnings": 1,
+                "battingPositionTotal": 9,
+                "openingSpells": 1
+              },
+              "ratings": {
+                "batting": 49,
+                "bowling": 48,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 9
+            },
+            {
+              "id": "de3d549a",
+              "name": "AM Fernando",
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
+              "stats": {
+                "runs": 21,
+                "ballsFaced": 33,
+                "dismissals": 5,
+                "legalBalls": 690,
+                "conceded": 784,
+                "wickets": 23,
+                "catches": 2,
+                "stumpings": 0,
+                "battingInnings": 8,
+                "battingPositionTotal": 82,
+                "openingSpells": 13
+              },
+              "ratings": {
+                "batting": 48,
+                "bowling": 50,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 10
+            },
+            {
+              "id": "de7d833e",
+              "name": "D Madushanka",
+              "lastPlayed": "2026-12-13",
+              "matches": 9,
+              "stats": {
+                "runs": 3,
+                "ballsFaced": 16,
+                "dismissals": 1,
+                "legalBalls": 498,
+                "conceded": 539,
+                "wickets": 17,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 4,
+                "battingPositionTotal": 44,
+                "openingSpells": 9
+              },
+              "ratings": {
+                "batting": 48,
+                "bowling": 48,
+                "confidence": "established",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 11
             },
             {
               "id": "f24c6701",
@@ -12573,62 +12681,62 @@
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 9
+              "startingXI": false,
+              "battingOrder": null
             },
             {
-              "id": "de3d549a",
-              "name": "AM Fernando",
+              "id": "c05f9d20",
+              "name": "SSD Arachchige",
               "lastPlayed": "2026-10-31",
-              "matches": 12,
+              "matches": 5,
               "stats": {
-                "runs": 21,
-                "ballsFaced": 33,
-                "dismissals": 5,
-                "legalBalls": 631,
-                "conceded": 712,
-                "wickets": 19,
-                "catches": 1,
-                "stumpings": 0,
-                "battingInnings": 8,
-                "battingPositionTotal": 82,
-                "openingSpells": 12
-              },
-              "ratings": {
-                "batting": 48,
-                "bowling": 48,
-                "confidence": "established",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 10
-            },
-            {
-              "id": "de7d833e",
-              "name": "D Madushanka",
-              "lastPlayed": "2026-10-31",
-              "matches": 8,
-              "stats": {
-                "runs": 3,
-                "ballsFaced": 16,
-                "dismissals": 1,
-                "legalBalls": 438,
-                "conceded": 465,
-                "wickets": 15,
-                "catches": 1,
+                "runs": 61,
+                "ballsFaced": 49,
+                "dismissals": 4,
+                "legalBalls": 54,
+                "conceded": 59,
+                "wickets": 2,
+                "catches": 3,
                 "stumpings": 0,
                 "battingInnings": 4,
-                "battingPositionTotal": 44,
-                "openingSpells": 8
+                "battingPositionTotal": 26,
+                "openingSpells": 0
               },
               "ratings": {
-                "batting": 48,
-                "bowling": 49,
+                "batting": 51,
+                "bowling": 50,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": false,
+              "battingOrder": null
+            },
+            {
+              "id": "08548b13",
+              "name": "PHKD Mendis",
+              "lastPlayed": "2026-10-31",
+              "matches": 9,
+              "stats": {
+                "runs": 351,
+                "ballsFaced": 389,
+                "dismissals": 8,
+                "legalBalls": 24,
+                "conceded": 36,
+                "wickets": 0,
+                "catches": 4,
+                "stumpings": 0,
+                "battingInnings": 9,
+                "battingPositionTotal": 14,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 61,
+                "bowling": 47,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
-              "startingXI": true,
-              "battingOrder": 11
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "5750bcb4",
@@ -12685,33 +12793,6 @@
               "battingOrder": null
             },
             {
-              "id": "8ee36b18",
-              "name": "P Nissanka",
-              "lastPlayed": "2026-09-27",
-              "matches": 7,
-              "stats": {
-                "runs": 229,
-                "ballsFaced": 268,
-                "dismissals": 7,
-                "legalBalls": 0,
-                "conceded": 0,
-                "wickets": 0,
-                "catches": 0,
-                "stumpings": 0,
-                "battingInnings": 7,
-                "battingPositionTotal": 7,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": null,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
               "id": "732c038e",
               "name": "KIC Asalanka",
               "lastPlayed": "2026-09-27",
@@ -12732,87 +12813,6 @@
               "ratings": {
                 "batting": 48,
                 "bowling": 49,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "327b58d3",
-              "name": "PVD Chameera",
-              "lastPlayed": "2026-09-22",
-              "matches": 2,
-              "stats": {
-                "runs": 7,
-                "ballsFaced": 19,
-                "dismissals": 0,
-                "legalBalls": 114,
-                "conceded": 128,
-                "wickets": 5,
-                "catches": 0,
-                "stumpings": 0,
-                "battingInnings": 1,
-                "battingPositionTotal": 9,
-                "openingSpells": 1
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": 49,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "afe830a2",
-              "name": "RMMP Rathnayake",
-              "lastPlayed": "2026-06-03",
-              "matches": 1,
-              "stats": {
-                "runs": 0,
-                "ballsFaced": 1,
-                "dismissals": 1,
-                "legalBalls": 60,
-                "conceded": 54,
-                "wickets": 0,
-                "catches": 2,
-                "stumpings": 0,
-                "battingInnings": 1,
-                "battingPositionTotal": 8,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 50,
-                "bowling": 49,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": false,
-              "battingOrder": null
-            },
-            {
-              "id": "a97c8ec2",
-              "name": "PWH de Silva",
-              "lastPlayed": "2026-06-03",
-              "matches": 2,
-              "stats": {
-                "runs": 16,
-                "ballsFaced": 9,
-                "dismissals": 2,
-                "legalBalls": 120,
-                "conceded": 119,
-                "wickets": 2,
-                "catches": 0,
-                "stumpings": 0,
-                "battingInnings": 2,
-                "battingPositionTotal": 16,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 50,
-                "bowling": 50,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -14322,7 +14322,7 @@
           ]
         }
       ],
-      "latestMatch": "2026-12-12"
+      "latestMatch": "2026-12-14"
     },
     "T20": {
       "teams": [
@@ -14366,7 +14366,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 49,
+                "batting": 50,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -14690,7 +14690,7 @@
                 "openingSpells": 1
               },
               "ratings": {
-                "batting": 51,
+                "batting": 50,
                 "bowling": 50,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -14893,8 +14893,8 @@
           "name": "Bangladesh",
           "gameTeamId": 1,
           "logo": "assets/teams/ban.png",
-          "latestMatch": "2026-12-12",
-          "latestMatchId": "1525668.json",
+          "latestMatch": "2026-12-13",
+          "latestMatchId": "1525669.json",
           "startingXI": [
             "bb95564b",
             "80fe764d",
@@ -14902,34 +14902,34 @@
             "9e52a414",
             "489aaf0a",
             "711249d1",
-            "37654b75",
             "5935d694",
+            "37654b75",
             "0a8fce53",
             "492ff0c2",
-            "ef18b66e"
+            "5dbdecf1"
           ],
           "stale": false,
           "players": [
             {
               "id": "bb95564b",
               "name": "Saif Hassan",
-              "lastPlayed": "2026-12-12",
-              "matches": 12,
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
-                "runs": 209,
-                "ballsFaced": 182,
-                "dismissals": 11,
+                "runs": 211,
+                "ballsFaced": 185,
+                "dismissals": 12,
                 "legalBalls": 45,
                 "conceded": 55,
                 "wickets": 3,
                 "catches": 6,
                 "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 13,
+                "battingInnings": 12,
+                "battingPositionTotal": 14,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 49,
+                "batting": 48,
                 "bowling": 53,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -14940,23 +14940,23 @@
             {
               "id": "80fe764d",
               "name": "Tanzid Hasan",
-              "lastPlayed": "2026-12-12",
-              "matches": 12,
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
-                "runs": 318,
-                "ballsFaced": 236,
-                "dismissals": 9,
+                "runs": 322,
+                "ballsFaced": 241,
+                "dismissals": 10,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 5,
                 "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 20,
+                "battingInnings": 12,
+                "battingPositionTotal": 22,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 65,
+                "batting": 59,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -14967,23 +14967,23 @@
             {
               "id": "0404d43c",
               "name": "Liton Das",
-              "lastPlayed": "2026-12-12",
-              "matches": 6,
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
               "stats": {
-                "runs": 55,
-                "ballsFaced": 42,
+                "runs": 60,
+                "ballsFaced": 50,
                 "dismissals": 5,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 4,
                 "stumpings": 0,
-                "battingInnings": 5,
-                "battingPositionTotal": 15,
+                "battingInnings": 6,
+                "battingPositionTotal": 18,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 49,
+                "batting": 47,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -14994,23 +14994,23 @@
             {
               "id": "9e52a414",
               "name": "Towhid Hridoy",
-              "lastPlayed": "2026-12-12",
-              "matches": 12,
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
-                "runs": 308,
-                "ballsFaced": 216,
-                "dismissals": 9,
+                "runs": 309,
+                "ballsFaced": 218,
+                "dismissals": 10,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 6,
                 "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 47,
+                "battingInnings": 12,
+                "battingPositionTotal": 51,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 51,
+                "batting": 49,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -15021,19 +15021,19 @@
             {
               "id": "489aaf0a",
               "name": "Parvez Hossain Emon",
-              "lastPlayed": "2026-12-12",
-              "matches": 12,
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
-                "runs": 158,
-                "ballsFaced": 136,
-                "dismissals": 11,
+                "runs": 172,
+                "ballsFaced": 146,
+                "dismissals": 12,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 4,
                 "stumpings": 0,
-                "battingInnings": 11,
-                "battingPositionTotal": 44,
+                "battingInnings": 12,
+                "battingPositionTotal": 49,
                 "openingSpells": 0
               },
               "ratings": {
@@ -15048,23 +15048,23 @@
             {
               "id": "711249d1",
               "name": "Shamim Hossain",
-              "lastPlayed": "2026-12-12",
-              "matches": 7,
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
                 "runs": 59,
-                "ballsFaced": 49,
-                "dismissals": 4,
+                "ballsFaced": 52,
+                "dismissals": 5,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
                 "catches": 4,
                 "stumpings": 0,
-                "battingInnings": 6,
-                "battingPositionTotal": 37,
+                "battingInnings": 7,
+                "battingPositionTotal": 43,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 50,
+                "batting": 49,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -15073,10 +15073,37 @@
               "battingOrder": 6
             },
             {
+              "id": "5935d694",
+              "name": "Rishad Hossain",
+              "lastPlayed": "2026-12-13",
+              "matches": 12,
+              "stats": {
+                "runs": 36,
+                "ballsFaced": 35,
+                "dismissals": 5,
+                "legalBalls": 233,
+                "conceded": 348,
+                "wickets": 11,
+                "catches": 5,
+                "stumpings": 0,
+                "battingInnings": 6,
+                "battingPositionTotal": 47,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 49,
+                "bowling": 47,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 7
+            },
+            {
               "id": "37654b75",
               "name": "Nasum Ahmed",
-              "lastPlayed": "2026-12-12",
-              "matches": 7,
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
                 "runs": 28,
                 "ballsFaced": 33,
@@ -15097,40 +15124,13 @@
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
-              "battingOrder": 7
-            },
-            {
-              "id": "5935d694",
-              "name": "Rishad Hossain",
-              "lastPlayed": "2026-12-12",
-              "matches": 11,
-              "stats": {
-                "runs": 36,
-                "ballsFaced": 35,
-                "dismissals": 5,
-                "legalBalls": 233,
-                "conceded": 348,
-                "wickets": 11,
-                "catches": 5,
-                "stumpings": 0,
-                "battingInnings": 5,
-                "battingPositionTotal": 40,
-                "openingSpells": 0
-              },
-              "ratings": {
-                "batting": 49,
-                "bowling": 47,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
               "battingOrder": 8
             },
             {
               "id": "0a8fce53",
               "name": "Mustafizur Rahman",
-              "lastPlayed": "2026-12-12",
-              "matches": 6,
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
               "stats": {
                 "runs": 10,
                 "ballsFaced": 11,
@@ -15156,8 +15156,8 @@
             {
               "id": "492ff0c2",
               "name": "R Mondol",
-              "lastPlayed": "2026-12-12",
-              "matches": 4,
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
               "stats": {
                 "runs": 0,
                 "ballsFaced": 1,
@@ -15181,6 +15181,33 @@
               "battingOrder": 10
             },
             {
+              "id": "5dbdecf1",
+              "name": "Khaled Ahmed",
+              "lastPlayed": "2026-12-13",
+              "matches": 2,
+              "stats": {
+                "runs": 0,
+                "ballsFaced": 0,
+                "dismissals": 0,
+                "legalBalls": 21,
+                "conceded": 47,
+                "wickets": 1,
+                "catches": 0,
+                "stumpings": 0,
+                "battingInnings": 0,
+                "battingPositionTotal": 0,
+                "openingSpells": 1
+              },
+              "ratings": {
+                "batting": null,
+                "bowling": 47,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": true,
+              "battingOrder": 11
+            },
+            {
               "id": "ef18b66e",
               "name": "Taskin Ahmed",
               "lastPlayed": "2026-12-12",
@@ -15201,33 +15228,6 @@
               "ratings": {
                 "batting": 50,
                 "bowling": 41,
-                "confidence": "limited",
-                "scale": "1–99; mapped to 1–62 in the game"
-              },
-              "startingXI": true,
-              "battingOrder": 11
-            },
-            {
-              "id": "5dbdecf1",
-              "name": "Khaled Ahmed",
-              "lastPlayed": "2026-12-10",
-              "matches": 1,
-              "stats": {
-                "runs": 0,
-                "ballsFaced": 0,
-                "dismissals": 0,
-                "legalBalls": 21,
-                "conceded": 47,
-                "wickets": 1,
-                "catches": 0,
-                "stumpings": 0,
-                "battingInnings": 0,
-                "battingPositionTotal": 0,
-                "openingSpells": 1
-              },
-              "ratings": {
-                "batting": null,
-                "bowling": 47,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -17100,7 +17100,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 58,
+                "batting": 57,
                 "bowling": 50,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -18038,7 +18038,7 @@
               },
               "ratings": {
                 "batting": 65,
-                "bowling": 57,
+                "bowling": 56,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -18119,7 +18119,7 @@
               },
               "ratings": {
                 "batting": 48,
-                "bowling": 66,
+                "bowling": 65,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -19992,7 +19992,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 60,
+                "batting": 59,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -21028,12 +21028,12 @@
           "name": "South Africa",
           "gameTeamId": 30,
           "logo": "assets/teams/saf.png",
-          "latestMatch": "2026-12-12",
-          "latestMatchId": "1525668.json",
+          "latestMatch": "2026-12-13",
+          "latestMatchId": "1525669.json",
           "startingXI": [
             "e87aeca2",
             "94268960",
-            "ef9acbcc",
+            "35f173a0",
             "844e79d1",
             "85b3fab2",
             "f0af99a7",
@@ -21048,8 +21048,8 @@
             {
               "id": "e87aeca2",
               "name": "J Hermann",
-              "lastPlayed": "2026-12-12",
-              "matches": 8,
+              "lastPlayed": "2026-12-13",
+              "matches": 9,
               "stats": {
                 "runs": 205,
                 "ballsFaced": 129,
@@ -21075,8 +21075,8 @@
             {
               "id": "94268960",
               "name": "S Qeshile",
-              "lastPlayed": "2026-12-12",
-              "matches": 2,
+              "lastPlayed": "2026-12-13",
+              "matches": 3,
               "stats": {
                 "runs": 34,
                 "ballsFaced": 16,
@@ -21084,7 +21084,7 @@
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 0,
+                "catches": 1,
                 "stumpings": 0,
                 "battingInnings": 2,
                 "battingPositionTotal": 4,
@@ -21100,25 +21100,25 @@
               "battingOrder": 2
             },
             {
-              "id": "ef9acbcc",
-              "name": "C Esterhuizen",
-              "lastPlayed": "2026-12-12",
-              "matches": 12,
+              "id": "35f173a0",
+              "name": "MP Breetzke",
+              "lastPlayed": "2026-12-13",
+              "matches": 1,
               "stats": {
-                "runs": 361,
-                "ballsFaced": 243,
-                "dismissals": 10,
+                "runs": 0,
+                "ballsFaced": 0,
+                "dismissals": 0,
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 14,
-                "stumpings": 1,
-                "battingInnings": 11,
-                "battingPositionTotal": 33,
+                "catches": 1,
+                "stumpings": 0,
+                "battingInnings": 0,
+                "battingPositionTotal": 0,
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 50,
+                "batting": null,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -21129,8 +21129,8 @@
             {
               "id": "844e79d1",
               "name": "D Brevis",
-              "lastPlayed": "2026-12-12",
-              "matches": 19,
+              "lastPlayed": "2026-12-13",
+              "matches": 20,
               "stats": {
                 "runs": 589,
                 "ballsFaced": 368,
@@ -21156,8 +21156,8 @@
             {
               "id": "85b3fab2",
               "name": "T Stubbs",
-              "lastPlayed": "2026-12-12",
-              "matches": 12,
+              "lastPlayed": "2026-12-13",
+              "matches": 13,
               "stats": {
                 "runs": 173,
                 "ballsFaced": 133,
@@ -21165,7 +21165,7 @@
                 "legalBalls": 0,
                 "conceded": 0,
                 "wickets": 0,
-                "catches": 9,
+                "catches": 12,
                 "stumpings": 0,
                 "battingInnings": 9,
                 "battingPositionTotal": 51,
@@ -21183,8 +21183,8 @@
             {
               "id": "f0af99a7",
               "name": "D Ferreira",
-              "lastPlayed": "2026-12-12",
-              "matches": 4,
+              "lastPlayed": "2026-12-13",
+              "matches": 5,
               "stats": {
                 "runs": 120,
                 "ballsFaced": 66,
@@ -21210,24 +21210,24 @@
             {
               "id": "28d6c44d",
               "name": "E Bosch",
-              "lastPlayed": "2026-12-12",
-              "matches": 6,
+              "lastPlayed": "2026-12-13",
+              "matches": 7,
               "stats": {
                 "runs": 11,
                 "ballsFaced": 9,
                 "dismissals": 1,
-                "legalBalls": 102,
-                "conceded": 128,
-                "wickets": 3,
+                "legalBalls": 115,
+                "conceded": 136,
+                "wickets": 5,
                 "catches": 4,
                 "stumpings": 0,
                 "battingInnings": 3,
                 "battingPositionTotal": 17,
-                "openingSpells": 4
+                "openingSpells": 5
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 49,
+                "bowling": 55,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -21237,8 +21237,8 @@
             {
               "id": "9a2fc964",
               "name": "BC Fortuin",
-              "lastPlayed": "2026-12-12",
-              "matches": 7,
+              "lastPlayed": "2026-12-13",
+              "matches": 8,
               "stats": {
                 "runs": 2,
                 "ballsFaced": 6,
@@ -21264,15 +21264,15 @@
             {
               "id": "20afc7e7",
               "name": "T van Vuuren",
-              "lastPlayed": "2026-12-12",
-              "matches": 2,
+              "lastPlayed": "2026-12-13",
+              "matches": 3,
               "stats": {
                 "runs": 0,
                 "ballsFaced": 0,
                 "dismissals": 0,
-                "legalBalls": 24,
-                "conceded": 50,
-                "wickets": 0,
+                "legalBalls": 30,
+                "conceded": 51,
+                "wickets": 2,
                 "catches": 0,
                 "stumpings": 0,
                 "battingInnings": 0,
@@ -21281,7 +21281,7 @@
               },
               "ratings": {
                 "batting": null,
-                "bowling": 44,
+                "bowling": 52,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -21291,8 +21291,8 @@
             {
               "id": "7ec9711d",
               "name": "P Subrayen",
-              "lastPlayed": "2026-12-12",
-              "matches": 8,
+              "lastPlayed": "2026-12-13",
+              "matches": 9,
               "stats": {
                 "runs": 0,
                 "ballsFaced": 1,
@@ -21318,29 +21318,56 @@
             {
               "id": "201facae",
               "name": "N Mokoena",
-              "lastPlayed": "2026-12-12",
-              "matches": 8,
+              "lastPlayed": "2026-12-13",
+              "matches": 9,
               "stats": {
                 "runs": 26,
                 "ballsFaced": 24,
                 "dismissals": 2,
-                "legalBalls": 147,
-                "conceded": 214,
-                "wickets": 8,
+                "legalBalls": 159,
+                "conceded": 232,
+                "wickets": 9,
                 "catches": 2,
                 "stumpings": 0,
                 "battingInnings": 3,
                 "battingPositionTotal": 29,
-                "openingSpells": 3
+                "openingSpells": 4
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 53,
+                "bowling": 54,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
               "battingOrder": 11
+            },
+            {
+              "id": "ef9acbcc",
+              "name": "C Esterhuizen",
+              "lastPlayed": "2026-12-12",
+              "matches": 12,
+              "stats": {
+                "runs": 361,
+                "ballsFaced": 243,
+                "dismissals": 10,
+                "legalBalls": 0,
+                "conceded": 0,
+                "wickets": 0,
+                "catches": 14,
+                "stumpings": 1,
+                "battingInnings": 11,
+                "battingPositionTotal": 33,
+                "openingSpells": 0
+              },
+              "ratings": {
+                "batting": 50,
+                "bowling": null,
+                "confidence": "limited",
+                "scale": "1–99; mapped to 1–62 in the game"
+              },
+              "startingXI": false,
+              "battingOrder": null
             },
             {
               "id": "d3a1c63d",
@@ -22700,7 +22727,7 @@
               },
               "ratings": {
                 "batting": 52,
-                "bowling": 43,
+                "bowling": 44,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -23290,7 +23317,7 @@
               },
               "ratings": {
                 "batting": 49,
-                "bowling": 48,
+                "bowling": 49,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -23570,7 +23597,7 @@
           ]
         }
       ],
-      "latestMatch": "2026-12-12"
+      "latestMatch": "2026-12-13"
     }
   }
 }

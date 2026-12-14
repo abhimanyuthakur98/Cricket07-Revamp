@@ -10204,5 +10204,41 @@
     "fetchedAt": "2026-12-11T20:00:36.711898+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
+  },
+  "aa3c7a7a": {
+    "name": "Corey James Rocchiccioli",
+    "role": "bowl",
+    "position": "Bowler",
+    "bat_hand": "R",
+    "bowl_arm": "R",
+    "bowl_style": "offspin",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "8/10/1997",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1205981",
+    "fetchedAt": "2026-12-14T19:57:27.515289+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "c56fc66d": {
+    "name": "Jack Jamieson Clayton",
+    "role": "bat",
+    "position": "Batter",
+    "bat_hand": "L",
+    "bowl_arm": "L",
+    "bowl_style": "left-arm wrist",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "25/2/1999",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1202236",
+    "fetchedAt": "2026-12-14T19:57:27.923736+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
   }
 }
