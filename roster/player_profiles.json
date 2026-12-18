@@ -10240,5 +10240,23 @@
     "fetchedAt": "2026-12-14T19:57:27.923736+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
+  },
+  "9c7076d1": {
+    "name": "Warren Campbell",
+    "role": null,
+    "position": "Unknown",
+    "bat_hand": null,
+    "bowl_arm": null,
+    "bowl_style": null,
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": null,
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1564680",
+    "fetchedAt": "2026-12-18T09:59:17.166273+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
   }
 }
