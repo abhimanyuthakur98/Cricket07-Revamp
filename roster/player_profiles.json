@@ -10258,5 +10258,45 @@
     "fetchedAt": "2026-12-18T09:59:17.166273+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
+  },
+  "0164b064": {
+    "name": "Michael Gertges Neser",
+    "role": "allround",
+    "position": "Bowling allrounder",
+    "bat_hand": "R",
+    "bowl_arm": "R",
+    "bowl_style": "fast-medium",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "29/3/1990",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/full/376169.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/376169",
+    "fetchedAt": "2026-12-23T10:45:09.718680+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "86b4bf88": {
+    "name": "Mitchell Joseph Swepson",
+    "role": "bowl",
+    "position": "Bowler",
+    "bat_hand": "R",
+    "bowl_arm": "R",
+    "bowl_style": "legspin",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "4/10/1993",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/full/590326.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/590326",
+    "fetchedAt": "2026-12-23T10:45:09.669509+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "1c06d60a": {
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
   }
 }
