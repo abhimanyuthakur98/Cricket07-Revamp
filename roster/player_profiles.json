@@ -10297,6 +10297,20 @@
   },
   "1c06d60a": {
     "bioChecked": true,
-    "measurementStatus": "No linked biography with published measurements"
+    "measurementStatus": "No linked biography with published measurements",
+    "name": "Michael David Rae",
+    "role": "bowl",
+    "position": "Bowler",
+    "bat_hand": "R",
+    "bowl_arm": "R",
+    "bowl_style": "fast-medium",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "13/6/1995",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/622772",
+    "fetchedAt": "2026-12-24T10:51:31.794254+00:00"
   }
 }
