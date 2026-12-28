@@ -9805,7 +9805,7 @@
     "dateOfBirth": "19/3/2003",
     "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
     "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1295903",
-    "fetchedAt": "2026-11-26T13:03:43.889851+00:00",
+    "fetchedAt": "2026-12-28T12:17:13.066339+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
   },
@@ -9823,7 +9823,7 @@
     "dateOfBirth": "19/6/1995",
     "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
     "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/550187",
-    "fetchedAt": "2026-11-26T13:03:44.192973+00:00",
+    "fetchedAt": "2026-12-28T12:17:12.613987+00:00",
     "bioChecked": true,
     "measurementStatus": "No linked biography with published measurements"
   },
