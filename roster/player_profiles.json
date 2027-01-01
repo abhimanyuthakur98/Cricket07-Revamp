@@ -10312,5 +10312,27 @@
     "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
     "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/622772",
     "fetchedAt": "2026-12-24T10:51:31.794254+00:00"
+  },
+  "ac2e7ec0": {
+    "name": "Todd Raymond Murphy",
+    "role": "bowl",
+    "position": "Bowler",
+    "bat_hand": "L",
+    "bowl_arm": "R",
+    "bowl_style": "offspin",
+    "height": null,
+    "weight": null,
+    "displayHeight": null,
+    "displayWeight": null,
+    "dateOfBirth": "15/11/2000",
+    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/full/1193685.png",
+    "source": "https://site.web.api.espn.com/apis/common/v3/sports/cricket/icc-world-cup/athletes/1193685",
+    "fetchedAt": "2027-01-01T11:44:03.981630+00:00",
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
+  },
+  "4eb02f2e": {
+    "bioChecked": true,
+    "measurementStatus": "No linked biography with published measurements"
   }
 }
