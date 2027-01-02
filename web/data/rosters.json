@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2027-01-01",
-  "generatedAt": "2027-01-01T11:43:58.176847+00:00",
+  "asOf": "2027-01-02",
+  "generatedAt": "2027-01-02T10:44:59.114251+00:00",
   "source": {
     "name": "Cricsheet",
     "url": "https://cricsheet.org/",
@@ -55,7 +55,7 @@
               },
               "ratings": {
                 "batting": 64,
-                "bowling": 43,
+                "bowling": 44,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -1905,7 +1905,7 @@
                 "openingSpells": 4
               },
               "ratings": {
-                "batting": 48,
+                "batting": 49,
                 "bowling": 49,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -2518,7 +2518,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 67,
+                "batting": 66,
                 "bowling": 40,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -3991,7 +3991,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 67,
+                "batting": 66,
                 "bowling": 44,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -4527,7 +4527,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 57,
+                "batting": 56,
                 "bowling": 44,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -5735,7 +5735,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 56,
+                "batting": 55,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -7182,7 +7182,7 @@
               },
               "ratings": {
                 "batting": 68,
-                "bowling": 48,
+                "bowling": 49,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -7236,7 +7236,7 @@
               },
               "ratings": {
                 "batting": 56,
-                "bowling": 47,
+                "bowling": 48,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -7425,7 +7425,7 @@
               },
               "ratings": {
                 "batting": 47,
-                "bowling": 57,
+                "bowling": 56,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -7453,7 +7453,7 @@
               "ratings": {
                 "batting": 50,
                 "bowling": 52,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": true,
@@ -7853,7 +7853,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 46,
+                "bowling": 47,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -8124,7 +8124,7 @@
               "ratings": {
                 "batting": 49,
                 "bowling": 47,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": false,
@@ -8524,7 +8524,7 @@
               },
               "ratings": {
                 "batting": 48,
-                "bowling": 56,
+                "bowling": 55,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -9352,7 +9352,7 @@
                 "openingSpells": 3
               },
               "ratings": {
-                "batting": 46,
+                "batting": 47,
                 "bowling": 53,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -9379,7 +9379,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 47,
+                "batting": 48,
                 "bowling": 53,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -9645,7 +9645,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 68,
+                "batting": 67,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -9673,7 +9673,7 @@
               },
               "ratings": {
                 "batting": 48,
-                "bowling": 55,
+                "bowling": 54,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -10879,7 +10879,7 @@
                 "openingSpells": 1
               },
               "ratings": {
-                "batting": 51,
+                "batting": 50,
                 "bowling": 48,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -10987,7 +10987,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 59,
+                "batting": 58,
                 "bowling": 48,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -11334,7 +11334,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 53,
+                "batting": 52,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12298,7 +12298,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 54,
+                "batting": 53,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -12569,7 +12569,7 @@
               },
               "ratings": {
                 "batting": 49,
-                "bowling": 45,
+                "bowling": 46,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -13289,7 +13289,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 58,
+                "batting": 57,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -13667,7 +13667,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 54,
+                "batting": 53,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -14015,7 +14015,7 @@
               },
               "ratings": {
                 "batting": 49,
-                "bowling": 49,
+                "bowling": 50,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -14264,7 +14264,7 @@
             "83c3e8e3",
             "64775749"
           ],
-          "stale": false,
+          "stale": true,
           "players": [
             {
               "id": "f2c936d7",
@@ -14502,7 +14502,7 @@
               },
               "ratings": {
                 "batting": 48,
-                "bowling": 53,
+                "bowling": 52,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -16300,7 +16300,7 @@
             "249d60c9",
             "27fc5808"
           ],
-          "stale": false,
+          "stale": true,
           "players": [
             {
               "id": "3d284ca3",
@@ -16483,7 +16483,7 @@
                 "openingSpells": 2
               },
               "ratings": {
-                "batting": 58,
+                "batting": 57,
                 "bowling": 59,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -16754,7 +16754,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 55,
+                "bowling": 54,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -16965,7 +16965,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 55,
+                "batting": 54,
                 "bowling": null,
                 "confidence": "established",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -17183,7 +17183,7 @@
               "ratings": {
                 "batting": 50,
                 "bowling": 48,
-                "confidence": "established",
+                "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
               "startingXI": false,
@@ -18037,8 +18037,8 @@
                 "openingSpells": 16
               },
               "ratings": {
-                "batting": 48,
-                "bowling": 64,
+                "batting": 49,
+                "bowling": 63,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -18411,7 +18411,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 52,
+                "batting": 51,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -20344,7 +20344,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 48,
+                "bowling": 49,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -21442,7 +21442,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 57,
+                "batting": 56,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -21762,7 +21762,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 52,
+                "batting": 51,
                 "bowling": 52,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -22005,7 +22005,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 47,
+                "batting": 48,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
@@ -22592,7 +22592,7 @@
               },
               "ratings": {
                 "batting": 50,
-                "bowling": 49,
+                "bowling": 50,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
               },
@@ -23181,7 +23181,7 @@
                 "openingSpells": 0
               },
               "ratings": {
-                "batting": 49,
+                "batting": 50,
                 "bowling": null,
                 "confidence": "limited",
                 "scale": "1–99; mapped to 1–62 in the game"
